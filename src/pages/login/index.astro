@@ -1,0 +1,27 @@
+---
+// Served publicly by the Worker; the POST goes to the Worker, which checks the password.
+---
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>登入｜洛聖都快報</title><meta name="robots" content="noindex, nofollow" />
+  <link rel="manifest" href="/manifest.webmanifest" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/css/login.css" />
+</head>
+<body>
+  <main class="box">
+    <p class="name">洛聖都快報</p>
+    <p class="sub">GTA VI 中文情報・目前僅限受邀讀者</p>
+    <form method="post" action="/login/">
+      <label for="pw">網站密碼</label>
+      <input id="pw" name="password" type="password" autocomplete="current-password" required />
+      <input type="hidden" name="next" value="/" id="next" />
+      <button type="submit">進入</button>
+      <p class="err" id="err" hidden>密碼不正確，請再試一次。</p>
+    </form>
+    <p class="foot">非官方粉絲網站，與 Rockstar Games 無關聯。</p>
+  </main>
+  <script is:inline src="/js/login.js"></script>
+</body>
+</html>

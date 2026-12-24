@@ -1,0 +1,12 @@
+{
+  "default": {
+    "credit": "© Rockstar Games｜《俠盜獵車手 VI》官方截圖",
+    "creditUrl": "https://www.rockstargames.com/VI"
+  },
+  "files": {
+    "example-file-name.jpg": {
+      "alt_zh": "用一句中文描述圖片內容，例如：夕陽下的海灘與棕櫚樹",
+      "creditUrl": "https://www.rockstargames.com/VI"
+    }
+  }
+}

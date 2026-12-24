@@ -1,0 +1,44 @@
+{
+  "name": "lsd-express",
+  "private": true,
+  "type": "module",
+  "description": "洛聖都快報 — non-commercial Traditional Chinese GTA VI fan newspaper",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview:fixtures": "node scripts/preview-fixtures.mjs",
+    "preview:worker": "astro build && wrangler dev --port 8787 --var SITE_PASSWORD:local-test-pass --var SESSION_SECRET:local-test-secret-0123456789",
+    "check": "astro check && tsc --noEmit -p tsconfig.json && tsc --noEmit -p worker/tsconfig.json",
+    "check:data": "tsx scripts/check-data.ts",
+    "robot": "tsx pipeline/run.ts",
+    "writeups": "tsx scripts/apply-writeups.ts",
+    "volume": "tsx scripts/volume.ts",
+    "due": "tsx pipeline/due.ts",
+    "icons": "node scripts/make-icons.mjs",
+    "banners": "tsx scripts/import-banners.ts",
+    "screens": "tsx scripts/import-screens.ts",
+    "guide-queue": "tsx pipeline/guide-queue.ts",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "astro": "^7.4.14",
+    "fast-xml-parser": "^5.12.1",
+    "opencc-js": "^1.4.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@cloudflare/workers-types": "^5.20261202.1",
+    "@playwright/test": "^1.65.2",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.171.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261201.1": true
+  }
+}

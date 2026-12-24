@@ -1,0 +1,26 @@
+[
+  {
+    "src": "/images/test/banners/test-1-1280.webp",
+    "alt_zh": "測試用橫幅圖片 1（非遊戲畫面）",
+    "credit": "測試圖片 1（非官方）",
+    "creditUrl": "https://example.com/test-credit",
+    "srcset": "/images/test/banners/test-1-640.webp 640w, /images/test/banners/test-1-1280.webp 1280w",
+    "original": "test-1.jpg"
+  },
+  {
+    "src": "/images/test/banners/test-2-1280.webp",
+    "alt_zh": "測試用橫幅圖片 2（非遊戲畫面）",
+    "credit": "測試圖片 2（非官方）",
+    "creditUrl": "https://example.com/test-credit",
+    "srcset": "/images/test/banners/test-2-640.webp 640w, /images/test/banners/test-2-1280.webp 1280w",
+    "original": "test-2.jpg"
+  },
+  {
+    "src": "/images/test/banners/test-3-1280.webp",
+    "alt_zh": "測試用橫幅圖片 3（非遊戲畫面）",
+    "credit": "測試圖片 3（非官方）",
+    "creditUrl": "https://example.com/test-credit",
+    "srcset": "/images/test/banners/test-3-640.webp 640w, /images/test/banners/test-3-1280.webp 1280w",
+    "original": "test-3.jpg"
+  }
+]

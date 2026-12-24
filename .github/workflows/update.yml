@@ -1,0 +1,77 @@
+# The update robot (§3, §9). Public repo → free Actions minutes. Secrets only in repo settings, never in files.
+name: update
+
+on:
+  schedule:
+    # GitHub delays/drops scheduled runs, worst at the top of the hour → odd minutes + backups.
+    # Every run starts with the "due" check, so backups only do work when the paper is 100+ minutes old.
+    - cron: '17 */2 * * *'    # main: every 2 h at :17
+    - cron: '47 */2 * * *'    # backup 30 min later
+    - cron: '17 1-23/2 * * *' # backup on odd hours
+  push:
+    paths: ['.github/trigger'] # self-repair fallback: a routine pushes this file to kick the robot
+  workflow_dispatch:
+    inputs:
+      force: { description: 'Run even if not due', type: boolean, default: false }
+
+concurrency: { group: update, cancel-in-progress: false }
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TZ: Asia/Taipei
+      HAS_CF: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+
+      - name: Due check
+        id: due
+        env:
+          FORCE: ${{ github.event_name != 'schedule' && 'true' || 'false' }}
+        run: npm run due
+
+      - name: Robot (one automatic retry after 1 minute)
+        if: steps.due.outputs.due == 'true'
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: npm run robot || (echo "retrying in 60 s" && sleep 60 && npm run robot)
+
+      - name: Data checks (safe mode — record, don't block publishing)
+        if: steps.due.outputs.due == 'true'
+        shell: bash
+        run: set -o pipefail; npm run check:data 2>&1 | tee check.log || STEP=check-data LOG=check.log npx tsx scripts/record-problem.ts
+
+      - name: Unit tests (frozen fixtures only)
+        if: steps.due.outputs.due == 'true'
+        run: npm test
+
+      - name: Build
+        if: steps.due.outputs.due == 'true'
+        run: npm run build
+
+      - name: Deploy to Cloudflare
+        if: steps.due.outputs.due == 'true' && env.HAS_CF == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx wrangler deploy
+
+      - name: Record failure in data/problems.json
+        if: failure()
+        run: STEP="update-workflow" LOG=/dev/null MESSAGE="run ${{ github.run_id }} failed; see Actions log" npx tsx scripts/record-problem.ts
+
+      - name: Commit data
+        if: always() && steps.due.outputs.due == 'true'
+        run: |
+          git config user.name "lsd-express-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || (git commit -m "data: robot update $(date '+%Y-%m-%d %H:%M') UTC+8" && git push)

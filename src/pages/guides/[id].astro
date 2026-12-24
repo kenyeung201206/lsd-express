@@ -1,0 +1,104 @@
+---
+import Base from '../../layouts/Base.astro';
+import Stars from '../../components/Stars.astro';
+import { load } from '../../lib/data';
+import type { Guide } from '../../lib/schemas';
+import { guideContext, STATUS_ZH } from '../../lib/guides';
+import { fmtDateTime } from '../../lib/text';
+
+export function getStaticPaths() {
+  return load('guides').map((guide) => ({ params: { id: guide.id }, props: { guide } }));
+}
+const { guide: g } = Astro.props as { guide: Guide };
+const ctx = guideContext();
+const shown = ctx.status(g);
+const st = STATUS_ZH[shown.status];
+const targets = g.targets.map((t) => { const [base, id] = t.split(':') as ['weapons' | 'vehicles' | 'items', string]; const e = ctx.db[base].find((x) => x.id === id); return e ? { href: `/${base}/${id}/`, name: e.name_zh?.value ?? e.name_en } : null; }).filter((x): x is { href: string; name: string } => !!x);
+const pending = new Set(g.screensNeeded.map((x) => x.key));
+const SIZES = '(min-width: 760px) 720px, 100vw';
+const toSeconds = (t: string) => t.split(':').map(Number).reduce((a, b) => a * 60 + b, 0);
+---
+<Base title={g.title_zh} section="guides">
+  <article data-guide={g.id} data-story-id={`g-${g.id}`}>
+    <h1 class="page">{g.title_zh}</h1>
+    <div class="meta">
+      <span class:list={['chip', st.chip]}>{st.long}</span>
+      <span>最後確認 {g.lastVerified}</span>
+      <button class="btn" type="button" data-fav={`guide:${g.id}`} aria-pressed="false" aria-label="加入收藏">☆ 收藏</button>
+    </div>
+
+    {g.spoiler && <p class="notice">⚠ 本篇含劇透：會說到後期任務名稱與結局內容。</p>}
+    {shown.because && <p class="notice">⚠ {fmtDateTime(shown.because.at)} 的更新提到這篇攻略的內容：<a href={shown.because.url} rel="noopener" target="_blank">{shown.because.headline}</a>。步驟可能已經不同，確認前請小心。</p>}
+    {g.confirmedInGame && <p class="sources">站長已於 {g.confirmedInGame} 在遊戲內照著做過一次。</p>}
+
+    <section class="summary" aria-label="攻略摘要">
+      <dl class="facts">
+        <dt>可以得到</dt><dd>{g.reward_zh}</dd>
+        <dt>需求</dt><dd>{g.requirements_zh.length ? g.requirements_zh.join('、') : '來源沒有寫'}</dd>
+        <dt>花費</dt><dd>{g.cost ?? '未知'}</dd>
+        <dt>所需時間</dt><dd>{g.time_zh ?? '未知'}</dd>
+        <dt>難度</dt><dd><Stars n={g.difficulty} label="難度" /></dd>
+        <dt>步驟</dt><dd>{g.steps.length} 步</dd>
+        {targets.length > 0 && (<><dt>相關資料</dt><dd>{targets.map((t, i) => <>{i > 0 && '、'}<a href={t.href}>{t.name}</a></>)}</dd></>)}
+      </dl>
+    </section>
+
+    {g.map && (
+      <>
+        <h2 class="sec">地圖</h2>
+        <div class="mapbox">
+          <img class="zoomable" src={g.map.image.src} srcset={g.map.image.srcset} sizes={SIZES} alt={g.map.image.alt_zh} loading="lazy" />
+          {g.map.pins.map((p) => <a class="pin" href={`#step-${p.n}`} data-pin-x={p.x} data-pin-y={p.y} aria-label={`第 ${p.n} 步的位置`}><span>{p.n}</span></a>)}
+        </div>
+        <p class="credit-line">地圖：{g.map.image.credit}。點圖釘跳到對應步驟，點地圖可放大。</p>
+      </>
+    )}
+
+
+    <h2 class="sec">步驟</h2>
+    <ol class="steps">
+      {g.steps.map((s, i) => (
+        <li class="step" id={`step-${s.n}`} data-step={s.n}>
+          <div class="num" aria-hidden="true">{s.n}</div>
+          <p class="txt"><span class="sr-only">第 {s.n} 步：</span>{s.text_zh}</p>
+          {s.image && (
+            <figure>
+              <img class="zoomable" src={s.image.src} srcset={s.image.srcset} sizes={SIZES} alt={s.image.alt_zh} loading="lazy" />
+              <figcaption>{s.image.credit}{s.mapPin ? `・地圖 ${s.mapPin} 號點` : ''}</figcaption>
+            </figure>
+          )}
+          {!s.image && pending.has(`step-${s.n}`) && <p class="pic-wait">📷 這一步的遊戲截圖準備中</p>}
+          {s.tip && <p class="tip">💡 {s.tip}</p>}
+          {s.warning && <p class="warn">⚠ {s.warning}</p>}
+          <div class="actions">
+            {s.videoAt && g.video && <a class="btn" href={`https://www.youtube.com/watch?v=${g.video.youtubeId}&t=${toSeconds(s.videoAt)}s`} rel="noopener" target="_blank">▶ 影片 {s.videoAt}</a>}
+            {i < g.steps.length - 1
+              ? <a class="btn primary" href={`#step-${g.steps[i + 1]!.n}`} data-next>下一步 ↓</a>
+              : <span class="btn primary" aria-hidden="true">完成 ✓</span>}
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    {g.extra.map((x) => (<><h2 class="sec">{x.title_zh}</h2><ul class="extra">{x.items_zh.map((m) => <li>{m}</li>)}</ul></>))}
+    {g.toCheck_zh.length > 0 && (<><h2 class="sec">還沒確認的地方</h2><p class="lede">以下內容來源沒有寫清楚，或只有一個來源；玩過的人如果確認了，歡迎告訴站長。</p><ul>{g.toCheck_zh.map((m) => <li>{m}</li>)}</ul></>)}
+    {g.mistakes_zh.length > 0 && (<><h2 class="sec">常見錯誤</h2><ul>{g.mistakes_zh.map((m) => <li>{m}</li>)}</ul></>)}
+    {g.ifMissing_zh.length > 0 && (<><h2 class="sec">如果沒有出現</h2><ul>{g.ifMissing_zh.map((m) => <li>{m}</li>)}</ul></>)}
+
+    <h2 class="sec">來源</h2>
+    <ul class="sources">
+      {g.sources.map((s) => <li><a href={s.url} rel="noopener" target="_blank">{s.name}</a>{s.note && `（${s.note}）`}</li>)}
+    </ul>
+
+    {g.video && (
+      <details class="spoiler">
+        <summary>▶ 原始影片：{g.video.creator}（點開才會載入 YouTube）</summary>
+        <div class="vid"><button type="button" data-yt={g.video.youtubeId}>▶ 播放影片（youtube-nocookie.com）</button></div>
+      </details>
+    )}
+  </article>
+  <div class="progress" data-progress>
+    <span data-progress-text>共 {g.steps.length} 步</span>
+    <button class="btn primary" type="button" data-resume hidden>回到上次的步驟</button>
+  </div>
+</Base>

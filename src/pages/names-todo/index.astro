@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+import { load } from '../../lib/data';
+// For the site owner (§0.5 Rule #3): every database entry without a confirmed Chinese name.
+// A 简中 hint from a source is shown so the owner can compare it with the 繁中 game menu; it is never used as the name.
+const groups = [
+  { base: 'weapons', title: '武器', entries: load('weapons') },
+  { base: 'vehicles', title: '載具', entries: load('vehicles') },
+  { base: 'items', title: '特殊物品', entries: load('items') },
+].map((g) => ({ ...g, todo: g.entries.filter((e) => !e.name_zh) }));
+const total = groups.reduce((n, g) => n + g.todo.length, 0);
+---
+<Base title="待確認名稱" section="names">
+  <h1 class="page">待確認的中文名稱</h1>
+  <p class="lede">這些項目還沒有可靠的繁體中文名稱來源，所以網站暫時顯示英文名稱（共 {total} 筆）。
+  在遊戲裡（繁體中文介面）看到正式名稱後，記到 <code>data/term-names.json</code>（附來源），下次更新就會自動套用。
+  「简中參考」是简中攻略用的名稱，只供對照，繁中版可能不同。</p>
+  {groups.map((g) => g.todo.length > 0 && (
+    <section>
+      <h2 class="sec">{g.title}（{g.todo.length}）</h2>
+      <table class="todo">
+        <thead><tr><th scope="col">英文名稱</th><th scope="col">简中參考</th></tr></thead>
+        <tbody>
+          {g.todo.map((e) => (
+            <tr>
+              <td><a href={`/${g.base}/${e.id}/`}>{e.name_en}</a></td>
+              <td>{e.name_hint ? <a href={e.name_hint.source.url} rel="noopener" target="_blank">{e.name_hint.value}</a> : '—'}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+  ))}
+  <p><a href="/screens-todo/">另見：攻略截圖待辦</a></p>
+</Base>

@@ -1,0 +1,49 @@
+---
+import type { Weapon, Vehicle, Item } from '../lib/schemas';
+import { CONFIDENCE_ZH } from '../lib/text';
+import { load } from '../lib/data';
+import { guidesFor } from '../lib/guides';
+interface Props { entry: Weapon | Vehicle | Item; base: string; facts: [string, string | null | undefined][]; statsNote?: string }
+const { entry: e, base, facts, statsNote } = Astro.props;
+const name = e.name_zh?.value ?? e.name_en;
+const guides = guidesFor(base as 'weapons' | 'vehicles' | 'items', e, load('guides'));
+---
+<article data-story-id={`${base}-${e.id}`}>
+  <h1 class="page">{name}</h1>
+  <div class="meta">
+    <span>{e.name_en}</span>
+    <span class:list={['chip', `c-${e.confidence}`]}>{CONFIDENCE_ZH[e.confidence]}</span>
+    <span>最後確認 {e.lastVerified}</span>
+    <button class="btn" type="button" data-fav={`${base}:${e.id}`} aria-pressed="false" aria-label="加入收藏">☆ 收藏</button>
+  </div>
+  {!e.name_zh && <p class="notice">中文名稱尚未確認，暫時顯示英文名稱（本站不自行翻譯名稱）。</p>}
+  {e.name_zh && <p class="sources">中文名稱來源：<a href={e.name_zh.source.url} rel="noopener" target="_blank">{e.name_zh.source.name}</a></p>}
+
+  {e.images.map((img) => (
+    <figure><img class="zoomable" src={img.src} alt={img.alt_zh} loading="lazy" /><figcaption class="credit-line">{img.creditUrl ? <a href={img.creditUrl} rel="noopener" target="_blank">{img.credit}</a> : img.credit}</figcaption></figure>
+  ))}
+
+  <dl class="facts">
+    {facts.filter(([, v]) => v).map(([k, v]) => (<><dt>{k}</dt><dd>{v}</dd></>))}
+    <dt>取得方式</dt><dd>{e.howToGet_zh ?? '尚未確認'}</dd>
+    {e.notes_zh && (<><dt>備註</dt><dd>{e.notes_zh}</dd></>)}
+  </dl>
+
+  {e.stats.length > 0 && (
+    <section class="stats" aria-label="遊戲內評分">
+      <h2 class="sec">遊戲內評分</h2>
+      <dl class="statlist">
+        {e.stats.map((s) => (
+          <><dt>{s.label_zh}</dt><dd><meter min="0" max={s.max} value={s.value} aria-label={`${s.label_zh} ${s.value} / ${s.max}`}></meter><span class="v">{s.value}</span></dd></>
+        ))}
+      </dl>
+      <p class="statnote">{statsNote ?? '評分取自遊戲選單（滿分 10），不是實測數字。'}{e.statsSource && <>來源：<a href={e.statsSource.url} rel="noopener" target="_blank">{e.statsSource.name}</a></>}</p>
+    </section>
+  )}
+
+  <slot />
+  {guides.map((g) => <p><a class="btn primary" href={`/guides/${g.id}/`}>🎯 圖文攻略：{g.title_zh}</a></p>)}
+  <h2 class="sec">來源</h2>
+  <ul class="sources">{e.sources.map((s) => <li><a href={s.url} rel="noopener" target="_blank">{s.name}</a>{s.note && `（${s.note}）`}</li>)}</ul>
+  <p><a href={`/${base}/`}>← 回到列表</a></p>
+</article>

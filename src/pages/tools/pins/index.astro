@@ -1,0 +1,30 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { load } from '../../../lib/data';
+// Owner tool: place a guide's map pins by clicking, then paste the result into data/guides.json.
+const guides = load('guides');
+const withMap = guides.filter((g) => g.map);
+---
+<Base title="地圖圖釘工具" section="tools">
+  <h1 class="page">地圖圖釘工具（站長用）</h1>
+  <p class="lede">先用 <code>npm run screens</code> 匯入「&lt;攻略 id&gt;--map」地圖截圖。選好攻略後，<strong>照提示的步驟順序</strong>點地圖上的位置（只有標了地點的步驟需要圖釘）。
+  完成後按「複製」，把結果貼到 <code>data/guides.json</code> 那篇攻略的 <code>"map" → "pins"</code>。</p>
+  {withMap.length ? (
+    <div data-pins-tool>
+      <label class="dbsort">攻略
+        <select data-pins-guide>
+          {withMap.map((g) => <option value={g.id} data-src={g.map!.image.src} data-steps={JSON.stringify(g.steps.filter((x) => x.mapPin).map((x) => x.n))} data-pins={JSON.stringify(g.map!.pins)}>{g.title_zh}</option>)}
+        </select>
+      </label>
+      <p class="dbcount" aria-live="polite" data-pins-status></p>
+      <div class="mapbox" data-pins-map><img alt="攻略地圖（點擊放圖釘）" data-pins-img /></div>
+      <p class="actions">
+        <button class="btn" type="button" data-pins-undo>↶ 撤銷最後一個</button>
+        <button class="btn" type="button" data-pins-clear>清除全部</button>
+        <button class="btn primary" type="button" data-pins-copy>複製 pins</button>
+      </p>
+      <label><span class="sr-only">pins 結果</span><textarea class="pins-out" rows="4" readonly data-pins-out></textarea></label>
+    </div>
+  ) : <p class="empty">還沒有攻略有地圖截圖。需要的截圖清單見 <a href="/screens-todo/">截圖待辦</a>。</p>}
+  <script is:inline src="/js/pins.js" defer></script>
+</Base>

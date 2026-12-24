@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import GuideCard from '../../components/GuideCard.astro';
+import { load } from '../../lib/data';
+const guides = load('guides').sort((a, b) => b.lastVerified.localeCompare(a.lastVerified));
+---
+<Base title="攻略" section="guides">
+  <h1 class="page">🎯 攻略</h1>
+  <p class="lede">一步一張圖的圖文攻略：怎麼取得武器、載具、收集品與隱藏物品。手機單手就能邊玩邊看。</p>
+  {guides.length ? <div class="grid two">{guides.map((g) => <GuideCard guide={g} />)}</div>
+    : <p class="empty">第一批圖文攻略整理中（需要你的遊戲截圖，見 docs/RUNBOOK.md）。</p>}
+</Base>

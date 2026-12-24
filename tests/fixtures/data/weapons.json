@@ -1,0 +1,85 @@
+[
+ {
+  "id": "test-pistol",
+  "name_en": "Test Pistol",
+  "name_zh": {
+   "value": "測試手槍",
+   "source": {
+    "name": "測試來源",
+    "url": "https://example.com/test"
+   }
+  },
+  "game": "gta6",
+  "howToGet_zh": "測試資料：在測試商店購買。",
+  "notes_zh": null,
+  "guideId": "test-guide",
+  "images": [],
+  "sources": [
+   {
+    "name": "測試來源",
+    "url": "https://example.com/test"
+   }
+  ],
+  "lastVerified": "2026-12-04",
+  "confidence": "community",
+  "class_zh": "手槍",
+  "price": "$700",
+  "where_zh": "測試商店",
+  "requirement_zh": null,
+  "upgrades_zh": [
+   "測試滅音器"
+  ],
+  "stats": [
+   {
+    "label_zh": "傷害",
+    "value": 4.2,
+    "max": 10
+   },
+   {
+    "label_zh": "射程",
+    "value": 6,
+    "max": 10
+   }
+  ],
+  "statsSource": {
+   "name": "測試來源",
+   "url": "https://example.com/test-stats",
+   "note": "測試評分"
+  },
+  "class_en": "Test Pistol Class"
+ },
+ {
+  "id": "test-rifle",
+  "name_en": "Test Rifle",
+  "name_zh": null,
+  "game": "gta6",
+  "howToGet_zh": null,
+  "notes_zh": null,
+  "guideId": null,
+  "images": [],
+  "sources": [
+   {
+    "name": "測試來源",
+    "url": "https://example.com/test2"
+   }
+  ],
+  "lastVerified": "2026-12-01",
+  "confidence": "rumour",
+  "class_zh": "突擊步槍",
+  "price": "$1,450",
+  "where_zh": null,
+  "requirement_zh": null,
+  "upgrades_zh": [],
+  "stats": [
+   {
+    "label_zh": "傷害",
+    "value": 5,
+    "max": 10
+   }
+  ],
+  "statsSource": {
+   "name": "測試來源",
+   "url": "https://example.com/test-stats"
+  }
+ }
+]

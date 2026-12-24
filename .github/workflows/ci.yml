@@ -1,0 +1,31 @@
+# Full checks on code changes only (data-only pushes from the robot skip this, §9).
+name: ci
+
+on:
+  push:
+    paths-ignore: ['data/**', 'docs/**', '.github/trigger']
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      DATA_DIR: tests/fixtures/data # builds and e2e use frozen fixtures, never live data
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - name: Type check
+        run: npm run check
+      - name: Unit tests
+        run: npm test
+      - name: Live data format check
+        run: DATA_DIR=data npm run check:data
+      - name: Build (fixtures)
+        run: npm run build
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps chromium webkit
+      - name: E2E + Worker smoke test on Cloudflare's runtime (wrangler dev)
+        run: npm run test:e2e

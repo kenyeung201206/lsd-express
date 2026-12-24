@@ -1,0 +1,14 @@
+{
+  // 洛聖都快報: static Astro build served by a Worker that enforces the site password.
+  "name": "lsd-express",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "404-page"
+  },
+  "observability": { "enabled": true }
+  // Secrets (set with `wrangler secret put`, never in this file): SITE_PASSWORD, SESSION_SECRET
+}

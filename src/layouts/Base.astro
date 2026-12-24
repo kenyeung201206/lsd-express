@@ -1,0 +1,73 @@
+---
+import { load } from '../lib/data';
+import { fmtDateTime, fmtLongDate } from '../lib/text';
+import Banner from '../components/Banner.astro';
+
+interface Props { title?: string; section?: string; banner?: boolean; description?: string }
+const { title, section = '', banner = false, description = '繁體中文 GTA VI 情報、圖文攻略、武器與載具資料庫。' } = Astro.props;
+const meta = load('meta');
+const SECTIONS = [
+  ['home', '/', '頭版'],
+  ['guides', '/guides/', '🎯 攻略'],
+  ['news', '/news/', '新聞'],
+  ['updates', '/updates/', '更新與修正'],
+  ['weapons', '/weapons/', '武器'],
+  ['vehicles', '/vehicles/', '載具'],
+  ['items', '/items/', '特殊物品'],
+  ['videos', '/videos/', '影片'],
+  ['search', '/search/', '搜尋'],
+  ['favorites', '/favorites/', '★ 收藏'],
+] as const;
+const fullTitle = title ? `${title}｜洛聖都快報` : '洛聖都快報｜GTA VI 中文情報與攻略';
+---
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0b0a12" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/icons/icon-180.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="洛聖都快報" />
+  <script is:inline src="/js/theme.js"></script>
+  <link rel="stylesheet" href="/css/site.css" />
+</head>
+<body>
+  <a class="skip" href="#main">跳到內容</a>
+  <div class="wrap">
+    <div class="top">
+      <span data-today>{fmtLongDate(new Date())}・台港時間</span>
+      <button class="btn" type="button" data-theme-toggle aria-label="切換 夜報（深色）／日報（淺色）">☾ 夜報</button>
+    </div>
+    <header class="mast">
+      <a href="/"><p class="name">洛聖都快報</p></a>
+      <div class="sub">GTA VI 中文情報・攻略・資料庫</div>
+    </header>
+    <div class="rule"></div><div class="rule thin"></div>
+    <nav class="menu" aria-label="分類">
+      {SECTIONS.map(([key, href, label]) => (
+        <a href={href} class:list={[{ hot: key === 'guides' }]} aria-current={key === section ? 'page' : undefined}>{label}</a>
+      ))}
+    </nav>
+    {banner && <Banner />}
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site">
+      <p>非官方粉絲網站，與 Rockstar Games 或 Take-Two Interactive 無關聯；非商業用途，無廣告。遊戲圖片 © Rockstar Games，各附來源。</p>
+      <p>文章以中文來源為主，每則標示來源語言與可信度（官方／社群／傳聞）。所有時間為台港時間（UTC+8）。</p>
+      <p>{meta.lastUpdated ? `最後更新：${fmtDateTime(meta.lastUpdated)}` : '尚未有自動更新紀錄'}・<a href="/logout/">登出</a></p>
+    </footer>
+  </div>
+  <dialog class="zoom" data-zoom aria-label="放大圖片">
+    <form method="dialog"><button class="btn" aria-label="關閉">✕ 關閉</button></form>
+    <img alt="" />
+  </dialog>
+  <script is:inline src="/js/app.js" defer></script>
+</body>
+</html>

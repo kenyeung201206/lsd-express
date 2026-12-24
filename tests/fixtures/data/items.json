@@ -1,0 +1,58 @@
+[
+ {
+  "id": "test-figure",
+  "name_en": "Test Figure",
+  "name_zh": {
+   "value": "測試模型",
+   "source": {
+    "name": "測試來源",
+    "url": "https://example.com/test"
+   }
+  },
+  "game": "gta6",
+  "howToGet_zh": "測試資料：收集品。",
+  "notes_zh": null,
+  "guideId": "test-guide",
+  "images": [],
+  "sources": [
+   {
+    "name": "測試來源",
+    "url": "https://example.com/test"
+   }
+  ],
+  "lastVerified": "2026-12-04",
+  "confidence": "community",
+  "kind": "collectible",
+  "limited": null
+ },
+ {
+  "id": "test-gold-pistol",
+  "name_en": "Test Gold Pistol",
+  "name_zh": null,
+  "name_hint": {
+   "value": "测试金枪",
+   "lang": "zh-Hans",
+   "source": {
+    "name": "測試來源",
+    "url": "https://example.com/test-hint"
+   }
+  },
+  "game": "gta6",
+  "howToGet_zh": "測試資料：在測試地點撿到。",
+  "notes_zh": null,
+  "guideId": null,
+  "images": [],
+  "sources": [
+   {
+    "name": "測試來源",
+    "url": "https://example.com/test3"
+   }
+  ],
+  "lastVerified": "2026-12-04",
+  "confidence": "community",
+  "kind": "special-weapon",
+  "limited": null,
+  "baseWeaponId": "test-pistol",
+  "price": null
+ }
+]

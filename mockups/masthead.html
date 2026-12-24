@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>洛聖都快報 — 刊頭設計稿 A / B / C</title>
+<style>
+  :root{
+    --pink:#ff3ea5; --teal:#19e6d4; --sun:#ffb347; --ink:#0b0a12; --paper:#15131f; --text:#f3eefc; --muted:#b9b1cc;
+    --cjk: "Noto Sans TC","Microsoft JhengHei","PingFang TC","Heiti TC",sans-serif;
+    --serif: "Noto Serif TC","PMingLiU","Songti TC",serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#07060c;color:var(--text);font-family:var(--cjk);font-size:16px;line-height:1.6}
+  body{padding:env(safe-area-inset-top) env(safe-area-inset-right) 40px env(safe-area-inset-left)}
+  .intro{max-width:1100px;margin:0 auto;padding:20px 16px 4px}
+  .intro h1{font-size:20px;margin:0 0 4px}
+  .intro p{margin:0;color:var(--muted);font-size:15px}
+  .opt{max-width:1100px;margin:28px auto 0;padding:0 12px}
+  .tag{display:inline-block;font-weight:800;letter-spacing:.08em;background:#fff;color:#000;padding:2px 10px;border-radius:4px;margin:0 0 8px 4px}
+  .tag small{font-weight:500;color:#333;margin-left:6px;letter-spacing:0}
+  .frame{border-radius:14px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+
+  /* shared pieces */
+  .menu{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 12px;-webkit-overflow-scrolling:touch}
+  .menu::-webkit-scrollbar{display:none}
+  .menu a{flex:0 0 auto;min-height:44px;display:flex;align-items:center;padding:0 14px;border-radius:999px;color:var(--text);text-decoration:none;font-weight:700;font-size:16px;border:1px solid rgba(255,255,255,.18)}
+  .menu a.hot{background:var(--pink);color:#140010;border-color:var(--pink)}
+  .meta{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;margin-bottom:6px}
+  .chip{padding:1px 8px;border-radius:4px;font-weight:700}
+  .c-src{background:rgba(25,230,212,.15);color:#7ff5ea}
+  .c-off{background:#ffe36b;color:#221a00}
+  .c-com{background:#c9b8ff;color:#1a0f3d}
+  .c-rum{background:transparent;color:#ff9ccf;border:1px dashed #ff9ccf}
+  .c-new{background:var(--pink);color:#fff}
+  .card h3{margin:0 0 4px;font-size:18px;line-height:1.4}
+  .card p{margin:0;color:var(--muted);font-size:16px}
+  .credit{position:absolute;left:10px;top:8px;font-size:12px;background:rgba(0,0,0,.55);padding:2px 8px;border-radius:4px;color:#ddd;z-index:3}
+  .status{position:absolute;right:10px;top:8px;font-size:12px;background:rgba(0,0,0,.55);padding:2px 8px;border-radius:4px;z-index:3;color:#9ff5c9}
+  @media(max-width:560px){.status{top:auto;bottom:8px}}
+  .stars{color:var(--sun);letter-spacing:2px}
+  .stars i{color:rgba(255,255,255,.25);font-style:normal}
+  .toggle{min-width:44px;min-height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:transparent;color:var(--text);font-size:15px;font-weight:700;padding:0 12px;font-family:inherit}
+
+  /* ===== A: 霓虹夜報 — classic broadsheet at night ===== */
+  .A{background:var(--paper)}
+  .A .top{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;font-size:13px;color:var(--muted);border-bottom:1px solid rgba(255,255,255,.1)}
+  .A .mast{text-align:center;padding:18px 12px 10px}
+  .A .mast .name{font-family:var(--serif);font-weight:900;font-size:clamp(44px,12vw,96px);letter-spacing:.12em;line-height:1;margin:0;
+    color:#fff;text-shadow:0 0 6px rgba(255,62,165,.9),0 0 22px rgba(255,62,165,.6),0 0 44px rgba(255,62,165,.35)}
+  .A .mast .sub{margin-top:8px;font-size:14px;letter-spacing:.3em;color:var(--teal)}
+  .A .rule{height:4px;margin:0 14px;background:linear-gradient(90deg,var(--teal),var(--pink));box-shadow:0 0 12px var(--pink)}
+  .A .rule.thin{height:1px;margin-top:3px;box-shadow:none}
+  .A .banner{position:relative;margin:12px 14px;border-radius:8px;overflow:hidden;aspect-ratio:16/7;min-height:150px}
+  .A .grid{display:grid;gap:12px;padding:4px 14px 18px}
+  .A .card{background:rgba(255,255,255,.04);border-left:3px solid var(--teal);padding:12px;border-radius:6px}
+  @media(min-width:760px){.A .grid{grid-template-columns:2fr 1fr 1fr}}
+
+  /* ===== B: 棕櫚夕陽 — neon sunset poster ===== */
+  .B{background:linear-gradient(180deg,#1b0b2e 0%,#3a0f4a 30%,#b8336a 62%,#ff8a4c 82%,#ffc46b 100%);position:relative}
+  .B .hero{position:relative;min-height:330px;overflow:hidden}
+  .B .sunball{position:absolute;left:50%;bottom:-120px;transform:translateX(-50%);width:420px;height:420px;border-radius:50%;
+    background:repeating-linear-gradient(180deg,#ffd36b 0 18px,transparent 18px 26px),radial-gradient(circle,#ffe08a,#ff5f8a);
+    -webkit-mask:linear-gradient(#000 40%,transparent 100%);mask:linear-gradient(#000 40%,transparent 100%);opacity:.9}
+  .B .name{position:relative;z-index:2;text-align:center;padding-top:34px;margin:0;font-weight:900;font-size:clamp(46px,13vw,110px);line-height:.95;
+    transform:skewX(-8deg);color:#fff;-webkit-text-stroke:2px #1b0b2e;
+    text-shadow:4px 4px 0 var(--pink),8px 8px 0 #1b0b2e}
+  .B .sub{position:relative;z-index:2;text-align:center;font-weight:800;letter-spacing:.4em;color:#1b0b2e;background:var(--teal);width:max-content;max-width:90%;margin:14px auto 0;padding:2px 14px;transform:skewX(-8deg)}
+  .B svg.palms{position:absolute;bottom:0;left:0;width:100%;height:150px;z-index:1}
+  .B .bar{background:#130a1f}
+  .B .grid{display:grid;gap:12px;padding:14px;background:#130a1f}
+  .B .card{background:#1f1430;border-radius:10px;padding:12px;border-top:4px solid var(--sun)}
+  @media(min-width:760px){.B .grid{grid-template-columns:repeat(3,1fr)}}
+
+  /* ===== C: 頭條快報 — tabloid + police file ===== */
+  .C{background:#0d0d10}
+  .C .head{display:grid;grid-template-columns:1fr;gap:0}
+  .C .name{margin:0;background:#e0183e;color:#fff;font-weight:900;font-size:clamp(42px,12vw,96px);line-height:1;padding:16px 14px 10px;letter-spacing:.04em;
+    display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
+  .C .name span.ed{font-size:14px;letter-spacing:.1em;background:#000;padding:4px 8px;white-space:nowrap}
+  .C .strip{display:flex;justify-content:space-between;align-items:center;background:#000;color:#fff;padding:6px 14px;font-size:14px;gap:10px;flex-wrap:wrap}
+  .C .ticker{overflow:hidden;white-space:nowrap;background:var(--teal);color:#001a17;font-weight:800;font-size:15px;padding:6px 0}
+  .C .ticker div{display:inline-block;padding-left:100%;animation:tick 22s linear infinite}
+  @keyframes tick{to{transform:translateX(-100%)}}
+  @media (prefers-reduced-motion:reduce){.C .ticker div{animation:none;padding-left:14px}}
+  .C .lead{position:relative;margin:12px 14px;min-height:190px;border:2px solid #fff;padding:14px;overflow:hidden}
+  .C .lead .stamp{position:absolute;right:-8px;top:18px;transform:rotate(12deg);border:3px solid #e0183e;color:#ff5a78;font-weight:900;font-size:22px;padding:2px 12px;z-index:3;background:rgba(13,13,16,.6)}
+  .C .lead h2{position:relative;z-index:2;font-size:clamp(24px,6vw,40px);line-height:1.2;margin:70px 0 6px;text-shadow:0 2px 8px #000}
+  .C .grid{display:grid;gap:10px;padding:0 14px 18px}
+  .C .card{background:#f2ecdf;color:#1a1612;padding:12px;border-radius:2px;position:relative}
+  .C .card p{color:#4a4238}
+  .C .card .c-src{color:#055;background:#bdf3ee}
+  .C .card .c-rum{color:#a0003c;border-color:#a0003c}
+  .C .clip{position:absolute;top:-6px;left:14px;width:40px;height:12px;background:#9aa;border-radius:2px}
+  @media(min-width:760px){.C .grid{grid-template-columns:repeat(3,1fr)}}
+
+  .note{max-width:1100px;margin:10px auto 0;padding:0 16px;color:var(--muted);font-size:14px}
+  footer{max-width:1100px;margin:30px auto 0;padding:0 16px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+
+<div class="intro">
+  <h1>洛聖都快報 · 刊頭設計稿（三選一）</h1>
+  <p>這些都是「夜城報紙」方向的變化版。標題、內文都是示意文字；橫幅之後會換成你手動加入的官方截圖（附來源）。全部圖形為原創 CSS / SVG。</p>
+</div>
+
+<!-- ================= A ================= -->
+<section class="opt">
+  <div class="tag">A · 霓虹夜報 <small>經典報紙版面＋霓虹標題</small></div>
+  <div class="frame A">
+    <div class="top"><span>2026年12月4日（四）· 台港時間</span><button class="toggle" aria-label="切換日報 / 夜報">☾ 夜報</button></div>
+    <div class="mast">
+      <p class="name">洛聖都快報</p>
+      <div class="sub">GTA VI 中文情報 · 攻略 · 資料庫</div>
+    </div>
+    <div class="rule"></div><div class="rule thin"></div>
+    <nav class="menu" aria-label="分類">
+      <a href="#">頭版</a><a class="hot" href="#">🎯 攻略</a><a href="#">新聞</a><a href="#">更新與修正</a><a href="#">武器</a><a href="#">載具</a><a href="#">特殊物品</a><a href="#">影片</a><a href="#">搜尋</a><a href="#">★ 收藏</a>
+    </nav>
+    <div class="banner">
+      <span class="credit">官方截圖位置 · © Rockstar Games（來源連結）</span>
+      <span class="status">● 服務狀態：手動連結</span>
+      <svg viewBox="0 0 800 350" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" role="img" aria-label="示意：夜晚城市天際線">
+        <defs>
+          <linearGradient id="skyA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c0820"/><stop offset=".6" stop-color="#3b0f4f"/><stop offset="1" stop-color="#ff3ea5"/></linearGradient>
+          <linearGradient id="seaA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0b3a"/><stop offset="1" stop-color="#07060c"/></linearGradient>
+        </defs>
+        <rect width="800" height="350" fill="url(#skyA)"/>
+        <circle cx="620" cy="90" r="34" fill="#ffe7f4" opacity=".85"/>
+        <g fill="#0a0714">
+          <rect x="0" y="200" width="60" height="80"/><rect x="55" y="150" width="40" height="130"/><rect x="95" y="175" width="55" height="105"/>
+          <rect x="150" y="110" width="38" height="170"/><rect x="165" y="90" width="8" height="20"/><rect x="188" y="160" width="70" height="120"/>
+          <rect x="258" y="130" width="44" height="150"/><rect x="302" y="185" width="60" height="95"/><rect x="362" y="95" width="50" height="185"/>
+          <polygon points="362,95 387,60 412,95"/><rect x="412" y="150" width="70" height="130"/><rect x="482" y="120" width="40" height="160"/>
+          <rect x="522" y="170" width="80" height="110"/><rect x="602" y="140" width="46" height="140"/><rect x="648" y="190" width="70" height="90"/><rect x="718" y="160" width="82" height="120"/>
+        </g>
+        <g fill="#19e6d4" opacity=".8">
+          <rect x="160" y="125" width="4" height="4"/><rect x="172" y="140" width="4" height="4"/><rect x="372" y="120" width="4" height="4"/><rect x="390" y="150" width="4" height="4"/>
+          <rect x="420" y="170" width="4" height="4"/><rect x="440" y="190" width="4" height="4"/><rect x="490" y="140" width="4" height="4"/><rect x="610" y="160" width="4" height="4"/>
+        </g>
+        <g fill="#ff3ea5" opacity=".85"><rect x="270" y="150" width="4" height="4"/><rect x="200" y="180" width="4" height="4"/><rect x="540" y="190" width="4" height="4"/><rect x="730" y="180" width="4" height="4"/></g>
+        <rect y="280" width="800" height="70" fill="url(#seaA)"/>
+        <g stroke="#ff3ea5" stroke-width="2" opacity=".35"><line x1="150" y1="295" x2="260" y2="295"/><line x1="360" y1="310" x2="440" y2="310"/><line x1="580" y1="300" x2="700" y2="300"/></g>
+      </svg>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="meta"><span class="chip c-new">新</span><span class="chip c-src">中文來源</span><span class="chip c-off">官方</span><span>12/04 12:30</span></div>
+        <h3>（示意）今日頭條標題會在這裡，最多兩行</h3>
+        <p>（示意）重點整理：用我們自己的話寫成的兩三句摘要，附原文連結與來源名稱。</p>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="chip c-src">中文來源</span><span class="chip c-com">社群</span></div>
+        <h3>（示意）如何取得 ○○ 載具</h3>
+        <p>8 個步驟 · 約 15 分鐘 · 難度 <span class="stars">★★<i>★★★</i></span></p>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="chip c-rum">傳聞 / 未證實</span></div>
+        <h3>（示意）線上模式消息</h3>
+        <p>尚未有官方日期。</p>
+      </article>
+    </div>
+  </div>
+  <p class="note">A：最像一份「報紙」，霓虹只用在刊名和線條上，閱讀最舒服、最耐看。</p>
+</section>
+
+<!-- ================= B ================= -->
+<section class="opt">
+  <div class="tag">B · 棕櫚夕陽 <small>海報式夕陽＋夜色內文</small></div>
+  <div class="frame B">
+    <div class="hero">
+      <span class="credit">官方截圖位置 · © Rockstar Games</span>
+      <div class="sunball"></div>
+      <p class="name">洛聖都<br>快報</p>
+      <div class="sub">GTA VI 中文情報</div>
+      <svg class="palms" viewBox="0 0 800 150" preserveAspectRatio="none" aria-hidden="true">
+        <g fill="#1b0b2e">
+          <rect x="0" y="120" width="800" height="30"/>
+          <path d="M70 150 C72 110 78 70 92 30 L96 31 C84 70 80 110 80 150Z"/>
+          <path d="M94 30 c-30 -6 -55 4 -70 20 c22 -10 46 -14 70 -16Z M94 30 c22 -16 50 -18 70 -8 c-24 0 -48 4 -70 12Z M94 30 c-12 -18 -34 -26 -54 -24 c20 6 38 14 54 26Z M94 30 c18 -4 40 6 52 24 c-18 -12 -36 -18 -52 -20Z"/>
+          <path d="M700 150 C698 115 690 80 676 45 L680 44 C694 80 704 115 710 150Z"/>
+          <path d="M678 44 c-26 -4 -48 6 -62 22 c20 -10 42 -16 62 -18Z M678 44 c20 -14 46 -16 64 -6 c-22 0 -44 4 -64 10Z M678 44 c-10 -16 -30 -22 -48 -20 c18 6 34 12 48 22Z"/>
+          <rect x="240" y="95" width="40" height="30"/><rect x="280" y="80" width="26" height="45"/><rect x="306" y="100" width="50" height="25"/>
+          <rect x="460" y="88" width="34" height="37"/><rect x="494" y="70" width="22" height="55"/><rect x="516" y="96" width="46" height="29"/>
+        </g>
+      </svg>
+    </div>
+    <nav class="menu bar" aria-label="分類">
+      <a href="#">頭版</a><a class="hot" href="#">🎯 攻略</a><a href="#">新聞</a><a href="#">更新與修正</a><a href="#">武器</a><a href="#">載具</a><a href="#">特殊物品</a><a href="#">影片</a><a href="#">搜尋</a><a href="#">★ 收藏</a>
+    </nav>
+    <div class="grid">
+      <article class="card">
+        <div class="meta"><span class="chip c-new">新</span><span class="chip c-src">中文來源</span><span class="chip c-off">官方</span></div>
+        <h3>（示意）今日頭條標題</h3><p>（示意）兩三句重點整理。</p>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="chip c-src">中文來源</span><span class="chip c-com">社群</span></div>
+        <h3>（示意）如何取得 ○○ 武器</h3><p>6 個步驟 · 難度 <span class="stars">★★★<i>★★</i></span></p>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="chip c-rum">傳聞 / 未證實</span></div>
+        <h3>（示意）PC 版消息</h3><p>官方未公布。</p>
+      </article>
+    </div>
+  </div>
+  <p class="note">B：刊頭最有「GTA 海報」的味道（夕陽、棕櫚、粗斜體），內文仍是深色。刊頭較高，手機上要捲一下才看到新聞。</p>
+</section>
+
+<!-- ================= C ================= -->
+<section class="opt">
+  <div class="tag">C · 頭條快報 <small>小報風＋警局檔案卡片</small></div>
+  <div class="frame C">
+    <div class="head">
+      <p class="name">洛聖都快報 <span class="ed">夜間版</span></p>
+      <div class="strip"><span>2026年12月4日（四）· 台港時間</span><span>通緝等級 <span class="stars">★★★<i>★★</i></span> ＝ 新聞重要度</span></div>
+      <div class="ticker"><div>（示意跑馬燈）最新攻略 ‧ 更新與修正 ‧ 新武器資料 ‧ 新影片重點整理 ‧ 點選「攻略」看圖文步驟</div></div>
+    </div>
+    <nav class="menu" aria-label="分類">
+      <a href="#">頭版</a><a class="hot" href="#">🎯 攻略</a><a href="#">新聞</a><a href="#">更新與修正</a><a href="#">武器</a><a href="#">載具</a><a href="#">特殊物品</a><a href="#">影片</a><a href="#">搜尋</a><a href="#">★ 收藏</a>
+    </nav>
+    <div class="lead">
+      <span class="stamp">官方</span>
+      <svg viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%;opacity:.55" aria-hidden="true">
+        <defs><linearGradient id="skyC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05121a"/><stop offset="1" stop-color="#0e5a63"/></linearGradient></defs>
+        <rect width="800" height="300" fill="url(#skyC)"/>
+        <g fill="#03080b"><rect x="0" y="170" width="120" height="130"/><rect x="120" y="120" width="60" height="180"/><rect x="180" y="150" width="90" height="150"/><rect x="270" y="90" width="50" height="210"/><rect x="320" y="160" width="110" height="140"/><rect x="430" y="110" width="60" height="190"/><rect x="490" y="180" width="120" height="120"/><rect x="610" y="130" width="70" height="170"/><rect x="680" y="160" width="120" height="140"/></g>
+        <g stroke="#e0183e" stroke-width="3"><line x1="0" y1="240" x2="800" y2="230"/></g>
+      </svg>
+      <span class="credit">官方截圖位置 · © Rockstar Games</span>
+      <h2>（示意）今日最大頭條，用大字壓在官方截圖上</h2>
+      <div class="meta" style="position:relative;z-index:2"><span class="chip c-src">中文來源</span><span>12/04 12:30</span></div>
+    </div>
+    <div class="grid">
+      <article class="card"><span class="clip"></span>
+        <div class="meta"><span class="chip c-src">中文來源</span><span class="chip c-com">社群</span></div>
+        <h3>（示意）如何取得 ○○ 特殊物品</h3><p>檔案編號 G-0001 · 10 個步驟</p>
+      </article>
+      <article class="card"><span class="clip"></span>
+        <div class="meta"><span class="chip c-src">中文來源</span><span class="chip c-off">官方</span></div>
+        <h3>（示意）更新與修正摘要</h3><p>修正項目整理。</p>
+      </article>
+      <article class="card"><span class="clip"></span>
+        <div class="meta"><span class="chip c-rum">傳聞 / 未證實</span></div>
+        <h3>（示意）線上模式消息</h3><p>尚未有官方日期。</p>
+      </article>
+    </div>
+  </div>
+  <p class="note">C：最有衝擊力（紅色小報刊頭、跑馬燈、通緝星星＝重要度、檔案卡片）。資訊密度最高，但比 A 吵一點。</p>
+</section>
+
+<footer>非官方粉絲網站，與 Rockstar Games 或 Take-Two Interactive 無關聯。非商業用途。</footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import DbEntry from '../../components/DbEntry.astro';
+import { load } from '../../lib/data';
+import type { Vehicle } from '../../lib/schemas';
+export function getStaticPaths() {
+  return load('vehicles').map((entry) => ({ params: { id: entry.id }, props: { entry } }));
+}
+const { entry: e } = Astro.props as { entry: Vehicle };
+---
+<Base title={e.name_zh?.value ?? e.name_en} section="vehicles">
+  <DbEntry entry={e} base="vehicles" statsNote="評分取自遊戲改裝選單（滿分 10）；「速度」是選單評分，不是實測極速。" facts={[['類別', [e.class_zh, e.class_en].filter(Boolean).join('｜')], ['製造商', e.manufacturer], ['價格', e.price], ['購買地點', e.where_zh], ['極速', e.topSpeed ? `${e.topSpeed.value}（來源：${e.topSpeed.source.name}）` : null]]} />
+</Base>

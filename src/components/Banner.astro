@@ -1,0 +1,49 @@
+---
+import { load } from '../lib/data';
+// Official images are added BY HAND (rockstargames.com blocks ClaudeBot, see docs/SOURCES.md), then `npm run banners`.
+// Until there are some, show our own original skyline illustration.
+const banners = load('banners');
+const SIZES = '(min-width: 1100px) 1072px, calc(100vw - 28px)';
+---
+<div class="banner" data-banner data-interval="5000" role="region" aria-roledescription="輪播" aria-label="官方遊戲截圖">
+  {banners.length === 0 ? (
+    <>
+      <svg viewBox="0 0 800 350" preserveAspectRatio="xMidYMid slice" role="img" aria-label="本站原創插畫：夜晚的海濱城市天際線">
+        <defs>
+          <linearGradient id="bSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c0820"/><stop offset=".6" stop-color="#3b0f4f"/><stop offset="1" stop-color="#ff3ea5"/></linearGradient>
+          <linearGradient id="bSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0b3a"/><stop offset="1" stop-color="#07060c"/></linearGradient>
+        </defs>
+        <rect width="800" height="350" fill="url(#bSky)"/>
+        <circle cx="620" cy="90" r="34" fill="#ffe7f4" opacity=".85"/>
+        <g fill="#0a0714">
+          <rect x="0" y="200" width="60" height="80"/><rect x="55" y="150" width="40" height="130"/><rect x="95" y="175" width="55" height="105"/>
+          <rect x="150" y="110" width="38" height="170"/><rect x="165" y="90" width="8" height="20"/><rect x="188" y="160" width="70" height="120"/>
+          <rect x="258" y="130" width="44" height="150"/><rect x="302" y="185" width="60" height="95"/><rect x="362" y="95" width="50" height="185"/>
+          <polygon points="362,95 387,60 412,95"/><rect x="412" y="150" width="70" height="130"/><rect x="482" y="120" width="40" height="160"/>
+          <rect x="522" y="170" width="80" height="110"/><rect x="602" y="140" width="46" height="140"/><rect x="648" y="190" width="70" height="90"/><rect x="718" y="160" width="82" height="120"/>
+          <path d="M40 280 C42 250 46 225 56 200 L59 201 C51 226 48 251 47 280Z M57 200 c-22 -4 -40 3 -50 15 c16 -8 33 -11 50 -12Z M57 200 c16 -12 36 -13 50 -6 c-17 0 -34 3 -50 9Z M57 200 c-9 -13 -25 -19 -39 -17 c14 4 27 10 39 19Z"/>
+        </g>
+        <g fill="#19e6d4" opacity=".8"><rect x="160" y="125" width="4" height="4"/><rect x="172" y="140" width="4" height="4"/><rect x="372" y="120" width="4" height="4"/><rect x="390" y="150" width="4" height="4"/><rect x="420" y="170" width="4" height="4"/><rect x="440" y="190" width="4" height="4"/><rect x="490" y="140" width="4" height="4"/><rect x="610" y="160" width="4" height="4"/></g>
+        <g fill="#ff3ea5" opacity=".85"><rect x="270" y="150" width="4" height="4"/><rect x="200" y="180" width="4" height="4"/><rect x="540" y="190" width="4" height="4"/><rect x="730" y="180" width="4" height="4"/></g>
+        <rect y="280" width="800" height="70" fill="url(#bSea)"/>
+        <g stroke="#ff3ea5" stroke-width="2" opacity=".35"><line x1="150" y1="295" x2="260" y2="295"/><line x1="360" y1="310" x2="440" y2="310"/><line x1="580" y1="300" x2="700" y2="300"/></g>
+      </svg>
+      <span class="badge credit">本站原創插畫（官方截圖待加入）</span>
+    </>
+  ) : (
+    <>
+      {banners.map((b, i) => (
+        <img src={b.src} srcset={b.srcset} sizes={SIZES} alt={b.alt_zh} class:list={[{ on: i === 0 }]}
+             loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : 'low'} decoding="async"
+             data-credit={b.credit} data-credit-url={b.creditUrl} aria-hidden={i === 0 ? undefined : 'true'} />
+      ))}
+      <a class="badge credit" data-banner-credit href={banners[0]!.creditUrl} rel="noopener" target="_blank">{banners[0]!.credit}</a>
+      {banners.length > 1 && (
+        <div class="dots" role="group" aria-label="選擇圖片">
+          {banners.map((_, i) => <button type="button" data-dot={i} aria-label={`第 ${i + 1} 張`} aria-current={i === 0 ? 'true' : undefined}></button>)}
+        </div>
+      )}
+    </>
+  )}
+  <a class="badge status" href="https://support.rockstargames.com/servicestatus" rel="noopener" target="_blank" aria-label="Rockstar 服務狀態（外部連結）">● 狀態</a>
+</div>

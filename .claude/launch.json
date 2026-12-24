@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site (worker + password lock)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "preview:worker"
+      ],
+      "port": 8787
+    },
+    {
+      "name": "site with TEST data",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "preview:fixtures"
+      ],
+      "port": 8789
+    }
+  ]
+}

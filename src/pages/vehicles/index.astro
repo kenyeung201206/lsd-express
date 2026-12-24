@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import DbIndex from '../../components/DbIndex.astro';
+import { load } from '../../lib/data';
+const entries = load('vehicles');
+---
+<Base title="載具" section="vehicles">
+  <h1 class="page">載具</h1>
+  <p class="lede">車輛與載具：類別、製造商、遊戲改裝選單評分。價格、購買地點、免費取得方法只在有來源時顯示。</p>
+  <DbIndex entries={entries} base="vehicles" kindLabel={(e: any) => e.class_zh} sortStat="速度" />
+</Base>

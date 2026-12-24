@@ -1,0 +1,98 @@
+[
+ {
+  "id": "test-guide",
+  "title_zh": "如何取得 測試手槍（測試攻略）",
+  "targets": [
+   "weapons:test-pistol"
+  ],
+  "game": "gta6",
+  "spoiler": false,
+  "requirements_zh": [
+   "測試需求：完成序章"
+  ],
+  "reward_zh": "測試手槍",
+  "cost": "$0",
+  "time_zh": "約 5 分鐘",
+  "difficulty": 2,
+  "steps": [
+   {
+    "n": 1,
+    "text_zh": "測試步驟一：前往地圖上的 1 號點。",
+    "mapPin": 1,
+    "image": {
+     "src": "/images/test/grid-map.svg",
+     "alt_zh": "測試地圖，1 號點",
+     "credit": "本站繪製"
+    }
+   },
+   {
+    "n": 2,
+    "text_zh": "測試步驟二：進入建築物。",
+    "mapPin": 2,
+    "tip": "測試提示。"
+   },
+   {
+    "n": 3,
+    "text_zh": "測試步驟三：拿取物品。",
+    "warning": "測試警告。",
+    "videoAt": "1:23"
+   }
+  ],
+  "map": {
+   "image": {
+    "src": "/images/test/grid-map.svg",
+    "alt_zh": "測試地圖",
+    "credit": "本站繪製"
+   },
+   "pins": [
+    {
+     "n": 1,
+     "x": 30,
+     "y": 20
+    },
+    {
+     "n": 2,
+     "x": 60,
+     "y": 50
+    }
+   ]
+  },
+  "mistakes_zh": [
+   "測試常見錯誤。"
+  ],
+  "ifMissing_zh": [
+   "測試：重新載入存檔。"
+  ],
+  "sources": [
+   {
+    "name": "測試來源",
+    "url": "https://example.com/test",
+    "note": "影片 01:23"
+   }
+  ],
+  "lastVerified": "2026-12-04",
+  "status": "needs-check",
+  "video": {
+   "youtubeId": "testtest123",
+   "creator": "測試頻道",
+   "url": "https://example.com/test-video"
+  },
+  "screensNeeded": [
+   {
+    "key": "step-2",
+    "what_zh": "測試：建築物入口"
+   }
+  ],
+  "extra": [
+   {
+    "title_zh": "測試補充資料",
+    "items_zh": [
+     "測試補充一。"
+    ]
+   }
+  ],
+  "toCheck_zh": [
+   "測試：價格尚未確認。"
+  ]
+ }
+]

@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import { load } from '../../lib/data';
+import { fmtDateTime } from '../../lib/text';
+// YouTube API data must be refreshed or dropped within 30 days (docs/LEGAL.md); the robot enforces it, this is a second guard.
+const cutoff = Date.now() - 30 * 86400_000;
+const videos = load('videos').filter((v) => v.summary_zhHant && Date.parse(v.fetchedAt) > cutoff)
+  .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+---
+<Base title="影片" section="videos">
+  <h1 class="page">影片</h1>
+  <p class="lede">精選中文 GTA VI 影片，每支都附文字重點。影片要點了才會載入（不先連到 YouTube）。</p>
+  {videos.length ? (
+    <div class="grid two">
+      {videos.map((v) => (
+        <article class="card" id={`v-${v.id}`} data-story-id={`v-${v.id}`}>
+          <button class="btn fav" type="button" data-fav={`video:${v.id}`} aria-pressed="false" aria-label="加入收藏">☆</button>
+          <div class="meta"><span class="chip c-new" hidden data-new>新</span><span class="chip c-src">中文來源</span><time datetime={v.publishedAt}>{fmtDateTime(v.publishedAt)}</time></div>
+          <h3 class="vt">{v.title_orig}</h3>
+          <p>{v.summary_zhHant}</p>
+          <div class="vid"><button type="button" data-yt={v.id}>▶ 播放（youtube-nocookie.com）</button></div>
+          <div class="src">頻道：<a href={v.channelUrl} rel="noopener" target="_blank">{v.channel}</a></div>
+        </article>
+      ))}
+    </div>
+  ) : <p class="empty">加入 YouTube API 金鑰後，機器人會開始找中文影片。</p>}
+</Base>

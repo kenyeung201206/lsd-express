@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import DbEntry from '../../components/DbEntry.astro';
+import { load } from '../../lib/data';
+import type { Weapon, Item } from '../../lib/schemas';
+export function getStaticPaths() {
+  const items = load('items');
+  return load('weapons').map((entry) => ({ params: { id: entry.id }, props: { entry, variants: items.filter((i) => i.baseWeaponId === entry.id) } }));
+}
+const { entry: e, variants } = Astro.props as { entry: Weapon; variants: Item[] };
+---
+<Base title={e.name_zh?.value ?? e.name_en} section="weapons">
+  <DbEntry entry={e} base="weapons" statsNote="評分取自遊戲武器選單（滿分 10），不是實測數字。" facts={[['類別', [e.class_zh, e.class_en].filter(Boolean).join('｜')], ['價格', e.price], ['購買地點', e.where_zh], ['解鎖條件', e.requirement_zh], ['改裝', e.upgrades_zh.join('、') || null]]}>
+    {variants.length > 0 && (
+      <section>
+        <h2 class="sec">金色武器（獨特改款）取得方法</h2>
+        <ul class="sources">{variants.map((v) => <li><a href={`/items/${v.id}/`}>{v.name_zh?.value ?? v.name_en}</a></li>)}</ul>
+      </section>
+    )}
+  </DbEntry>
+</Base>

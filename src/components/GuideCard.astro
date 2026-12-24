@@ -1,0 +1,21 @@
+---
+import type { Guide } from '../lib/schemas';
+import { guideContext, STATUS_ZH } from '../lib/guides';
+import Stars from './Stars.astro';
+interface Props { guide: Guide }
+const { guide: g } = Astro.props;
+const st = STATUS_ZH[guideContext().status(g).status];
+---
+<article class="card lead" data-story-id={`g-${g.id}`}>
+  <button class="btn fav" type="button" data-fav={`guide:${g.id}`} aria-pressed="false" aria-label="加入收藏">☆</button>
+  <div class="meta">
+    <span class="chip c-new" hidden data-new>新</span>
+    <span class:list={['chip', st.chip]}>{st.short}</span>
+    {g.spoiler && <span class="chip c-rumour">含劇透</span>}
+    <span>{g.steps.length} 個步驟</span>
+    {g.time_zh && <span>{g.time_zh}</span>}
+    <span>難度 <Stars n={g.difficulty} label="難度" /></span>
+  </div>
+  <h3><a href={`/guides/${g.id}/`}>{g.title_zh}</a></h3>
+  <p>{g.spoiler ? '獎勵：含劇透，點進去才顯示' : `獎勵：${g.reward_zh}`}・最後確認 {g.lastVerified}</p>
+</article>

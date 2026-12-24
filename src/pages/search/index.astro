@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="搜尋" section="search">
+  <h1 class="page">搜尋</h1>
+  <label for="q" class="sr-only">搜尋新聞、攻略、武器、載具、物品</label>
+  <input id="q" type="search" placeholder="例如：手槍、跑車、收集品" autocomplete="off" data-search />
+  <p class="lede" data-search-count></p>
+  <ul class="dblist" data-search-results></ul>
+</Base>

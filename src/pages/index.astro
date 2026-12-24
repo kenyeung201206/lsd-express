@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import StoryCard from '../components/StoryCard.astro';
+import GuideCard from '../components/GuideCard.astro';
+import { load, visibleStories } from '../lib/data';
+
+const stories = visibleStories();
+const now = Date.parse(load('meta').lastUpdated ?? new Date().toISOString());
+const within = (iso: string, h: number) => now - Date.parse(iso) <= h * 3600_000;
+const byImportance = (a: (typeof stories)[number], b: (typeof stories)[number]) => b.importance - a.importance || b.publishedAt.localeCompare(a.publishedAt);
+
+// 今日頭條: most important of the last 48 h (fall back to the newest if it was a quiet two days).
+const recent = stories.filter((s) => within(s.publishedAt, 48));
+const top = (recent.length >= 3 ? [...recent].sort(byImportance) : [...stories]).slice(0, 3);
+const used = new Set(top.map((s) => s.id));
+// 本週更新與修正: patch/update stories of the last 7 days.
+const weekUpdates = stories.filter((s) => s.category === 'update' && within(s.publishedAt, 7 * 24)).slice(0, 4);
+weekUpdates.forEach((s) => used.add(s.id));
+// 社群攻略: guide-type stories from forums/news (our own picture+text guides come from guides.json).
+const communityGuides = stories.filter((s) => s.category === 'guide' && !used.has(s.id)).slice(0, 4);
+communityGuides.forEach((s) => used.add(s.id));
+const more = stories.filter((s) => !used.has(s.id)).slice(0, 6);
+const guides = load('guides').sort((a, b) => b.lastVerified.localeCompare(a.lastVerified)).slice(0, 4);
+---
+<Base section="home" banner>
+  <h1 class="sr-only">頭版</h1>
+  <h2 class="sec">今日頭條</h2>
+  {top.length ? (
+    <div class="grid three">{top.map((s, i) => <StoryCard story={s} lead={i === 0} />)}</div>
+  ) : <p class="empty">今天還沒有新聞，更新機器人約每 2 小時抓一次中文來源。</p>}
+
+  <h2 class="sec">🎯 最新攻略</h2>
+  {guides.length > 0 && <div class="grid two">{guides.map((g) => <GuideCard guide={g} />)}</div>}
+  {communityGuides.length > 0 && (
+    <>
+      <p class="lede">玩家社群整理的攻略（點標題看原文；本站圖文版整理中）：</p>
+      <div class="grid two">{communityGuides.map((s) => <StoryCard story={s} />)}</div>
+    </>
+  )}
+  {guides.length === 0 && communityGuides.length === 0 && <p class="empty">圖文攻略整理中。先看 <a href="/news/">新聞</a>。</p>}
+
+  <h2 class="sec">本週更新與修正</h2>
+  <p class="notice">GTA VI 目前只有單人模式，沒有每週活動；線上模式推出後，這裡會改成每週獎勵、折扣與限時內容。</p>
+  {weekUpdates.length ? <div class="grid">{weekUpdates.map((s) => <StoryCard story={s} />)}</div>
+    : <p class="empty">這 7 天沒有新的更新檔消息。<a href="/updates/">看過去的更新</a></p>}
+
+  {more.length > 0 && (
+    <>
+      <h2 class="sec">更多新聞</h2>
+      <div class="grid two">{more.map((s) => <StoryCard story={s} />)}</div>
+      <p><a class="btn" href="/news/">全部新聞 →</a></p>
+    </>
+  )}
+</Base>

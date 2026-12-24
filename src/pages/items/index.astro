@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro';
+import DbIndex from '../../components/DbIndex.astro';
+import { load } from '../../lib/data';
+import { ITEM_KIND_ZH } from '../../lib/text';
+const entries = load('items');
+const weapons = new Map(load('weapons').map((w) => [w.id, w]));
+// Gold weapons are grouped by the class of the gun they are based on (手槍, 突擊步槍…).
+const label = (e: any) => (e.kind === 'special-weapon' && weapons.get(e.baseWeaponId)?.class_zh ? `金色${weapons.get(e.baseWeaponId)!.class_zh}` : ITEM_KIND_ZH[e.kind]);
+---
+<Base title="特殊物品" section="items">
+  <h1 class="page">特殊物品</h1>
+  <p class="lede">金色武器（獨特改款）、收集品、隱藏物品、服裝與限時物品：是什麼、在哪裡、怎麼拿。先從玩家最常問的金色武器開始。</p>
+  <DbIndex entries={entries} base="items" kindLabel={label} />
+</Base>

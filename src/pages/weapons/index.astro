@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import DbIndex from '../../components/DbIndex.astro';
+import { load } from '../../lib/data';
+const entries = load('weapons');
+---
+<Base title="武器" section="weapons">
+  <h1 class="page">武器</h1>
+  <p class="lede">每把武器的類別、價格、在哪裡買、遊戲內評分。每一筆都附來源與最後確認日期。金色武器（獨特改款）在<a href="/items/">特殊物品</a>。</p>
+  <DbIndex entries={entries} base="weapons" kindLabel={(e: any) => e.class_zh} sortStat="傷害" />
+</Base>

@@ -1,0 +1,69 @@
+---
+import type { Weapon, Vehicle, Item } from '../lib/schemas';
+type Entry = Weapon | Vehicle | Item;
+interface Props {
+  entries: Entry[];
+  base: string;
+  kindLabel: (e: any) => string | null;
+  /** Label of the rating used by the "最高評分" sort, e.g. 傷害 or 速度. */
+  sortStat?: string;
+}
+const { entries, base, kindLabel, sortStat } = Astro.props;
+const display = (e: Entry) => e.name_zh?.value ?? e.name_en;
+const sorted = [...entries].sort((a, b) => display(a).localeCompare(display(b), 'zh-Hant'));
+// Classes in order of first appearance in the data (the source lists them pistol → explosive, car → truck).
+const classes = [...new Set(entries.map((e) => kindLabel(e)).filter((x): x is string => !!x))];
+const priceNum = (e: Entry) => {
+  const p = 'price' in e ? e.price : null;
+  return p ? Number(p.replace(/[^\d]/g, '')) : '';
+};
+const statOf = (e: Entry) => (sortStat ? e.stats.find((s) => s.label_zh === sortStat)?.value ?? '' : '');
+const named = entries.filter((e) => e.name_zh).length;
+---
+{sorted.length ? (
+  <div class="db" data-db>
+    <div class="dbtools">
+      <div class="chips" role="group" aria-label="依類別篩選">
+        <button class="btn chipbtn" type="button" data-db-class="" aria-pressed="true">全部 <span class="n">{entries.length}</span></button>
+        {classes.map((c) => (
+          <button class="btn chipbtn" type="button" data-db-class={c} aria-pressed="false">{c} <span class="n">{entries.filter((e) => kindLabel(e) === c).length}</span></button>
+        ))}
+      </div>
+      <div class="dbrow">
+        <label class="dbfind"><span class="sr-only">在列表中搜尋</span><input type="search" data-db-find placeholder="輸入名稱篩選，例如 K17" autocomplete="off" /></label>
+        <label class="dbsort">排序
+          <select data-db-sort>
+            <option value="name">名稱</option>
+            {entries.some((e) => priceNum(e) !== '') && <option value="price-asc">價格：低 → 高</option>}
+            {entries.some((e) => priceNum(e) !== '') && <option value="price-desc">價格：高 → 低</option>}
+            {sortStat && <option value="stat">{sortStat}：高 → 低</option>}
+          </select>
+        </label>
+      </div>
+      <p class="dbcount" aria-live="polite">顯示 <span data-db-shown>{entries.length}</span> 筆</p>
+    </div>
+    <ul class="dblist">
+      {sorted.map((e, i) => (
+        <li data-story-id={`${base}-${e.id}`} data-class={kindLabel(e) ?? ''} data-name={`${e.name_en} ${e.name_zh?.value ?? ''}`.toLowerCase()} data-price={priceNum(e)} data-stat={statOf(e)} data-order={i}>
+          <a href={`/${base}/${e.id}/`}>
+            <span>
+              <span class="chip c-new" hidden data-new>新</span>
+              <strong>{display(e)}</strong>
+              {e.name_zh && <span class="en">　{e.name_en}</span>}
+              {!e.name_zh && <span class="en">（中文名稱待確認）</span>}
+            </span>
+            <span class="en side">
+              {kindLabel(e) ?? ''}
+              {'price' in e && e.price && <span class="price">{e.price}</span>}
+              {sortStat && statOf(e) !== '' && <span class="stat">{sortStat} {statOf(e)}</span>}
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="empty" hidden data-db-none>沒有符合的項目。</p>
+    {named < entries.length && (
+      <p class="notice dbnote">有 {entries.length - named} 筆的中文名稱還沒有可靠來源，暫時顯示英文名稱（本站不自行翻譯）。<a href="/names-todo/">待確認名稱清單</a></p>
+    )}
+  </div>
+) : <p class="empty">資料建立中：每一筆都要有來源，不猜中文名稱，所以會慢慢增加。</p>}

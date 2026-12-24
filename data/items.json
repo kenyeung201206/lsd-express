@@ -1,0 +1,1230 @@
+[
+  {
+    "id": "mahi-nipper-38",
+    "name_en": "Mahi Nipper .38",
+    "name_zh": null,
+    "name_hint": {
+      "value": "鬼头刀尼珀.38",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "在起始槍店「查克釣獵」（Chuck's Tackle & Shot）以 $1,160 購買。",
+    "notes_zh": "以 Scorpio Nipper .38 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/nipper-38-4e261641",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "scorpio-nipper-38",
+    "price": "$1,160"
+  },
+  {
+    "id": "assassin-nipper-38",
+    "name_en": "Assassin Nipper .38",
+    "name_zh": null,
+    "name_hint": {
+      "value": "刺客尼珀.38",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_2.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "在鯧魚礁島群東南邊緣、零英里空軍基地以東的一艘失事船上，藏在船艙地板的小艙口裡。和「間諜船」支線謎題有關。",
+    "notes_zh": "以 Scorpio Nipper .38 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_2.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/nipper-38-4e261641",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "scorpio-nipper-38",
+    "price": null
+  },
+  {
+    "id": "low-point-nipper-38",
+    "name_en": "Low Point Nipper .38",
+    "name_zh": null,
+    "name_hint": {
+      "value": "低点尼珀.38",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_3.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "序章 Lucia 在小古巴發薪日貸款店用過的槍。回到那家貸款店，在隔壁建築（不是貸款店本身）屋頂的圓形出風口裡，只有 Lucia 能撿。",
+    "notes_zh": "以 Scorpio Nipper .38 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_3.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/nipper-38-4e261641",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "scorpio-nipper-38",
+    "price": null
+  },
+  {
+    "id": "turnt-nipper-38",
+    "name_en": "Turnt Nipper .38",
+    "name_zh": null,
+    "name_hint": {
+      "value": "特上头尼珀.38",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_4.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "山貓灣北端、北馬里亞納郡以西，一架墜毀後掛在樹上的滑翔傘，槍放在座椅裡。",
+    "notes_zh": "以 Scorpio Nipper .38 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_4.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/nipper-38-4e261641",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "scorpio-nipper-38",
+    "price": null
+  },
+  {
+    "id": "zodiac-nipper-38",
+    "name_en": "Zodiac Nipper .38",
+    "name_zh": null,
+    "name_hint": {
+      "value": "十二宫尼珀.38",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_5.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "大洋城「大洋海灘實驗室」活動據點的獎勵。",
+    "notes_zh": "以 Scorpio Nipper .38 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_5.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/nipper-38-4e261641",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "scorpio-nipper-38",
+    "price": null
+  },
+  {
+    "id": "duval-signature-es9",
+    "name_en": "Duval Signature ES9",
+    "name_zh": null,
+    "name_hint": {
+      "value": "杜瓦刻铭ES9",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_6.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "GTA VI 終極版內容，需擁有終極版。",
+    "notes_zh": "以 Girardi ES9 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_6.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/es9-debbe36f",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "girardi-es9",
+    "price": null
+  },
+  {
+    "id": "quarter-mile-es9",
+    "name_en": "Quarter Mile ES9",
+    "name_zh": null,
+    "name_hint": {
+      "value": "四分之一英里ES9",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_7.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "沃克斯曼島（罪惡城市中心以東）「查菲爾德倉儲物流公司」活動據點的獎勵。",
+    "notes_zh": "以 Girardi ES9 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_7.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/es9-debbe36f",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "girardi-es9",
+    "price": null
+  },
+  {
+    "id": "sand-storm-es9",
+    "name_en": "Sand Storm ES9",
+    "name_zh": null,
+    "name_hint": {
+      "value": "沙暴ES9",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_8.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "哈姆雷特東側的武裝國度槍店「火力傾銷」以 $1,470 購買。",
+    "notes_zh": "以 Girardi ES9 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_8.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/es9-debbe36f",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "girardi-es9",
+    "price": "$1,470"
+  },
+  {
+    "id": "the-guardian-es18",
+    "name_en": "The Guardian ES18",
+    "name_zh": null,
+    "name_hint": {
+      "value": "守护者ES18",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_9.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "小古巴「軍刀貨運場」活動據點的獎勵。",
+    "notes_zh": "以 Girardi ES18 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_9.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/girardi-es18-718eae10",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "girardi-es18",
+    "price": null
+  },
+  {
+    "id": "caminos-signature-k17",
+    "name_en": "Caminos Signature K17",
+    "name_zh": null,
+    "name_hint": {
+      "value": "卡米诺斯刻铭K17",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_10.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "GTA VI 終極版內容，需擁有終極版。",
+    "notes_zh": "以 Klose K17 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_10.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/k17-664c2127",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "klose-k17",
+    "price": null
+  },
+  {
+    "id": "dwnplys-k17",
+    "name_en": "DWNPLY's K17",
+    "name_zh": null,
+    "name_hint": {
+      "value": "D调的K17",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_11.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "主線第四章任務「頭版頭條」進行中，在大洋海灘的 VYB 夜店取得。",
+    "notes_zh": "以 Klose K17 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_11.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/k17-664c2127",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "klose-k17",
+    "price": null
+  },
+  {
+    "id": "ejs-k17",
+    "name_en": "EJ's K17",
+    "name_zh": null,
+    "name_hint": {
+      "value": "EJ的K17",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_12.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "接聯絡人 Billy 的第一個任務後，在顯化峽谷鐵道附近 EJ 的屍體旁撿到。",
+    "notes_zh": "以 Klose K17 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_12.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/k17-664c2127",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "klose-k17",
+    "price": null
+  },
+  {
+    "id": "ptt-youngin-k17",
+    "name_en": "PTT Youngin$ K17",
+    "name_zh": null,
+    "name_hint": {
+      "value": "扣扳机青年帮$K17",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_13.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "南區「卡瑪德文社區中心」活動據點的獎勵。",
+    "notes_zh": "以 Klose K17 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_13.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/k17-664c2127",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "klose-k17",
+    "price": null
+  },
+  {
+    "id": "san4san-k17",
+    "name_en": "San4San K17",
+    "name_zh": null,
+    "name_hint": {
+      "value": "血寨K17",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_14.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "罪惡城最北端牲畜場「血寨之聲錄音室」活動據點的獎勵。",
+    "notes_zh": "以 Klose K17 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_14.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/k17-664c2127",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "klose-k17",
+    "price": null
+  },
+  {
+    "id": "nite-raptor-k17",
+    "name_en": "Nite Raptor K17",
+    "name_zh": null,
+    "name_hint": {
+      "value": "夜袭迅猛龙K17",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_15.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "巴爾塞羅（罪惡城以西、巴克辛沼澤以東）的武裝國度槍店「黑色雄鷹」以 $2,050 購買。",
+    "notes_zh": "以 Klose K17 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_15.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/k17-664c2127",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "klose-k17",
+    "price": "$2,050"
+  },
+  {
+    "id": "dumpster-k17-mcd",
+    "name_en": "Dumpster K17 MCD",
+    "name_zh": null,
+    "name_hint": {
+      "value": "垃圾箱K17 MCD",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_16.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "隨機事件「垃圾箱律師」要遇到兩次：①到傍灣區杰克叔叔酒行附近公寓後方的垃圾箱（第三章起是 Bobby 的公寓），把他要的藥品「僵立停」交給他；②過一段遊戲時間，到大洋海灘典當之家後巷、沒上鎖的捲門倉庫拿兩包貨，帶回垃圾箱交給他，就會拿到這把槍。攻略作者說明：交藥品是不是必要條件還沒證實。",
+    "notes_zh": "以 Klose K17 MCD 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_16.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/klose-k17-mcd-c13f8a79",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "klose-k17-mcd",
+    "price": null
+  },
+  {
+    "id": "stoner-k17-mcd",
+    "name_en": "Stoner K17 MCD",
+    "name_zh": null,
+    "name_hint": {
+      "value": "瘾君子K17 MCD",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_17.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "安柏西亞以北、US-35 公路旁「大日子汽車旅館」115 號房，床右側床頭櫃上。",
+    "notes_zh": "以 Klose K17 MCD 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_17.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/klose-k17-mcd-c13f8a79",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "klose-k17-mcd",
+    "price": null
+  },
+  {
+    "id": "convict-kalinga-50",
+    "name_en": "Convict Kalinga .50",
+    "name_zh": null,
+    "name_hint": {
+      "value": "囚犯卡林加.50",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_30.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "雷奧奈達州立監獄附近一處坍塌的隧道裡。",
+    "notes_zh": "以 Fairview Kalinga .50 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_30.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/fairview-kalinga-50-32dad65c",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "fairview-kalinga-50",
+    "price": null
+  },
+  {
+    "id": "gils-kalinga-50",
+    "name_en": "Gil's Kalinga .50",
+    "name_zh": null,
+    "name_hint": {
+      "value": "吉尔的卡林加.50",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_31.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "主線任務「芝麻開門」中，練習開保險箱的獎勵。",
+    "notes_zh": "以 Fairview Kalinga .50 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_31.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/fairview-kalinga-50-32dad65c",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "fairview-kalinga-50",
+    "price": null
+  },
+  {
+    "id": "gutterball-moreland-850",
+    "name_en": "Gutterball Moreland 850",
+    "name_zh": null,
+    "name_hint": {
+      "value": "洗沟球莫兰德850",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_42.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "蓋爾霍恩港南端廢棄保齡球館（「大佬保齡球館」活動據點）的獎勵。",
+    "notes_zh": "以 Fortune & Son Moreland 850 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_42.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/850-b983299b",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "fortune-and-son-moreland-850",
+    "price": null
+  },
+  {
+    "id": "watcher-pro-moreland-850",
+    "name_en": "Watcher Pro Moreland 850",
+    "name_zh": null,
+    "name_hint": {
+      "value": "守望者专业莫兰德850",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_43.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "貝爾維爾最西側的「戰術槍支專營店」以 $1,470 購買。",
+    "notes_zh": "以 Fortune & Son Moreland 850 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_43.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/850-b983299b",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "fortune-and-son-moreland-850",
+    "price": "$1,470"
+  },
+  {
+    "id": "clunker-556",
+    "name_en": "Clunker 556",
+    "name_zh": null,
+    "name_hint": {
+      "value": "老东西556",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_82.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "蓋爾霍恩港北部海岸「布魯克斯船廠」活動據點：船廠北側兩層小樓的二樓辦公室，槍盒裡。",
+    "notes_zh": "以 Duke 556 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_82.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/556-b1b6171f",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "duke-556",
+    "price": null
+  },
+  {
+    "id": "cockroach-xtreme-556",
+    "name_en": "Cockroach Xtreme 556",
+    "name_zh": null,
+    "name_hint": {
+      "value": "蟑螂极限556",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_83.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "罪惡戴爾郡特科斯塔「日出汽車旅館」庭院裡的單車位車庫，從南側進去，在衛生紙堆後面。",
+    "notes_zh": "以 Duke 556 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_83.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/556-b1b6171f",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "duke-556",
+    "price": null
+  },
+  {
+    "id": "cold-war-556",
+    "name_en": "Cold War 556",
+    "name_zh": null,
+    "name_hint": {
+      "value": "冷战556",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_84.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "北馬里亞納郡大松樹地區西南側的地堡：在樹上的密碼鍵盤輸入 085355 打開艙門，進去先恢復供電，再到控制室打開機庫；槍靠在入口左後方的木箱旁。",
+    "notes_zh": "以 Duke 556 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_84.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/556-b1b6171f",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "duke-556",
+    "price": null
+  },
+  {
+    "id": "grx-556",
+    "name_en": "GRX 556",
+    "name_zh": null,
+    "name_hint": {
+      "value": "GRX 556",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_85.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "巴爾塞羅中心「雷奧奈達物流倉庫」活動據點的獎勵。",
+    "notes_zh": "以 Duke 556 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_85.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/556-b1b6171f",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "duke-556",
+    "price": null
+  },
+  {
+    "id": "kolt-and-associates-556",
+    "name_en": "Kolt & Associates 556",
+    "name_zh": null,
+    "name_hint": {
+      "value": "寇特联帮556",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_86.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "蓋爾霍恩港北部、布魯克斯船廠東邊不遠的「藏匿屋」活動據點的獎勵。",
+    "notes_zh": "以 Duke 556 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_86.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/556-b1b6171f",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "duke-556",
+    "price": null
+  },
+  {
+    "id": "rauls-cqb-556",
+    "name_en": "Raul's CQB 556",
+    "name_zh": null,
+    "name_hint": {
+      "value": "拉乌尔的CQB 556",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_87.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "Raul 任務線的「撞南牆」完成後永久獲得。（任務中在他的遊艇「幸運之手號」上會先暫時拿到 Raul's Heist 556。）",
+    "notes_zh": "以 Duke 556 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_87.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/556-b1b6171f",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "duke-556",
+    "price": null
+  },
+  {
+    "id": "rauls-heist-556",
+    "name_en": "Raul's Heist 556",
+    "name_zh": null,
+    "name_hint": {
+      "value": "拉乌尔的抢劫556",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_88.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "放在 Raul 的遊艇「幸運之手號」私人武器庫，任務「撞南牆」期間可以用；任務結束後留下來的是 Raul's CQB 556。",
+    "notes_zh": "以 Duke 556 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_88.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/556-b1b6171f",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "duke-556",
+    "price": null
+  },
+  {
+    "id": "star-spangled-556",
+    "name_en": "Star Spangled 556",
+    "name_zh": null,
+    "name_hint": {
+      "value": "星条旗556",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_89.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "南區（緊鄰南罪惡戴爾郡邊界）的「菲爾武裝國度」（Phil's Ammu-Nation）以 $3,050 購買。",
+    "notes_zh": "以 Duke 556 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_89.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/556-b1b6171f",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "duke-556",
+    "price": "$3,050"
+  },
+  {
+    "id": "nightmare-kz-59",
+    "name_en": "Nightmare KZ-59",
+    "name_zh": null,
+    "name_hint": {
+      "value": "梦魇KZ-59",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_93.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "先在所有羅傑斯牧場靶場拿到金牌，再到蓋爾霍恩港附近的羅傑斯牧場以 $2,630 購買。",
+    "notes_zh": "以 Kozlov KZ-59 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_93.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/assault-rifle-54296645",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "kozlov-kz-59",
+    "price": "$2,630"
+  },
+  {
+    "id": "drug-mule-kz-59",
+    "name_en": "Drug Mule KZ-59",
+    "name_zh": null,
+    "name_hint": {
+      "value": "毒骡KZ-59",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_94.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "豐饒礁島群北岸外海、零英里空軍基地西北方的水下：沉沒快艇的下方。水面漂著的包裹可以當位置記號。",
+    "notes_zh": "以 Kozlov KZ-59 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_94.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/assault-rifle-54296645",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "kozlov-kz-59",
+    "price": null
+  },
+  {
+    "id": "la-polilla-negra-kz-59",
+    "name_en": "La Polilla Negra KZ-59",
+    "name_zh": null,
+    "name_hint": {
+      "value": "黑蛾帮KZ-59",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_95.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "沃森灣（哈姆雷特以西）「帕爾默魚倉庫」活動據點的獎勵，倉庫在山貓礁島群沙洲東南端。",
+    "notes_zh": "以 Kozlov KZ-59 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_95.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/assault-rifle-54296645",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "kozlov-kz-59",
+    "price": null
+  },
+  {
+    "id": "marabunta-grande-kz-59",
+    "name_en": "Marabunta Grande KZ-59",
+    "name_zh": null,
+    "name_hint": {
+      "value": "马拉邦特帮KZ-59",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_96.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "哈姆雷特中心「諾瓦修車行廢品場」活動據點的獎勵（在薩拉中性沙龍和馬克西莫燒烤店後方）。",
+    "notes_zh": "以 Kozlov KZ-59 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_96.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/assault-rifle-54296645",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "kozlov-kz-59",
+    "price": null
+  },
+  {
+    "id": "petes-kz-59",
+    "name_en": "Pete's KZ-59",
+    "name_zh": null,
+    "name_hint": {
+      "value": "皮特的KZ-59",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_97.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "主線第四章 Pete 的支線任務「最後一英里：交接重任」：到日落私人機場，穿過紅門進入機庫後方房間，槍在桌上。",
+    "notes_zh": "以 Kozlov KZ-59 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_97.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/assault-rifle-54296645",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "kozlov-kz-59",
+    "price": null
+  },
+  {
+    "id": "san4san-kz-59",
+    "name_en": "San4San KZ-59",
+    "name_zh": null,
+    "name_hint": {
+      "value": "血寨KZ-59",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_98.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "罪惡城珍珠區南部「詹賈克汽修廠」活動據點的獎勵。",
+    "notes_zh": "以 Kozlov KZ-59 為基礎的獨特改款（金色武器）。地名、任務名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "sources": [
+      {
+        "name": "游民星空 GTA6 金色武器大全",
+        "url": "https://www.gamersky.com/handbook/202612/2259725_98.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/assault-rifle-54296645",
+        "note": "英文名稱"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "kozlov-kz-59",
+    "price": null
+  },
+  {
+    "id": "russos-1922",
+    "name_en": "Russo's 1922",
+    "name_zh": null,
+    "name_hint": {
+      "value": "鲁索的1922",
+      "lang": "zh-Hans",
+      "source": {
+        "name": "游民星空：GTA6 總統地堡位置與密碼",
+        "url": "https://www.gamersky.com/handbook/202611/2251466.shtml"
+      }
+    },
+    "game": "gta6",
+    "howToGet_zh": "在第一座總統地堡（晚寧沙地正北方的島上）打開總統的保險櫃（密碼 2975）取得。完整流程見圖文攻略。",
+    "notes_zh": "以 Duke 1922 為基礎的獨特改款（金色武器）。OP.GG 列的英文名是「Russo's 1992」，但基礎武器和游民星空都寫 1922，本站採用 1922。地名照简中攻略的寫法轉成繁體字，繁中版遊戲內的正式名稱可能不同。",
+    "guideId": null,
+    "images": [],
+    "sources": [
+      {
+        "name": "游民星空：GTA6 總統地堡位置與密碼",
+        "url": "https://www.gamersky.com/handbook/202611/2251466.shtml",
+        "note": "取得方法；本站用自己的話重寫，非原文"
+      },
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/duke-1922-2856c189",
+        "note": "英文名稱（列為 1992）"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [],
+    "statsSource": null,
+    "kind": "special-weapon",
+    "limited": null,
+    "baseWeaponId": "duke-1922",
+    "price": null
+  }
+]

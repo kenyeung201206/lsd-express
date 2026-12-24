@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import DbEntry from '../../components/DbEntry.astro';
+import { load } from '../../lib/data';
+import { ITEM_KIND_ZH } from '../../lib/text';
+import type { Item } from '../../lib/schemas';
+export function getStaticPaths() {
+  const weapons = new Map(load('weapons').map((w) => [w.id, w]));
+  return load('items').map((entry) => ({ params: { id: entry.id }, props: { entry, base: entry.baseWeaponId ? weapons.get(entry.baseWeaponId) ?? null : null } }));
+}
+const { entry: e, base } = Astro.props as { entry: Item; base: { id: string; name_en: string; name_zh: { value: string } | null; class_zh: string | null } | null };
+---
+<Base title={e.name_zh?.value ?? e.name_en} section="items">
+  <DbEntry entry={e} base="items" facts={[['類型', ITEM_KIND_ZH[e.kind]], ['價格', e.price], ['限時期間', e.limited ? `${e.limited.from} ～ ${e.limited.to}` : null]]}>
+    {base && <p>基礎武器：<a href={`/weapons/${base.id}/`}>{base.name_zh?.value ?? base.name_en}</a>{base.class_zh && `（${base.class_zh}）`}</p>}
+  </DbEntry>
+</Base>

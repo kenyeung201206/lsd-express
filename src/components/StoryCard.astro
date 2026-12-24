@@ -1,0 +1,22 @@
+---
+import type { Story } from '../lib/schemas';
+import { CONFIDENCE_ZH, LANG_ZH, fmtDateTime } from '../lib/text';
+import Stars from './Stars.astro';
+interface Props { story: Story; lead?: boolean }
+const { story: s, lead = false } = Astro.props;
+---
+<article class:list={['card', { lead }]} data-story-id={s.id}>
+  <button class="btn fav" type="button" data-fav={`news:${s.id}`} aria-pressed="false" aria-label="加入收藏">☆</button>
+  <div class="meta">
+    <span class="chip c-new" hidden data-new>新</span>
+    <span class="chip c-src">{LANG_ZH[s.lang_orig]}</span>
+    <span class:list={['chip', `c-${s.confidence}`]}>{CONFIDENCE_ZH[s.confidence]}</span>
+    <time datetime={s.publishedAt}>{fmtDateTime(s.publishedAt)}</time>
+    <Stars n={s.importance} label="重要度" />
+  </div>
+  <h3><a href={s.sourceUrl} rel="noopener" target="_blank">{s.headline_zhHant}</a></h3>
+  {s.summary_zhHant && (s.summary_zhHant.startsWith('【劇透】')
+    ? <details class="spoiler-sum"><summary>⚠ 含劇透：點開看重點</summary><p>{s.summary_zhHant.replace('【劇透】', '')}</p></details>
+    : <p>{s.summary_zhHant}</p>)}
+  <div class="src">來源：{s.sourceName}（點標題開啟原文）</div>
+</article>

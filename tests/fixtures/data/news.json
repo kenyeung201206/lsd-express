@@ -1,0 +1,18 @@
+[
+  { "id": "aaaaaaaaaaa1", "sourceId": "test", "sourceName": "測試新聞網", "sourceUrl": "https://example.com/news/1", "lang_orig": "zh-Hant",
+    "title_orig": "測試新聞一", "headline_zhHant": "【測試】官方更新修正了多項問題", "summary_zhHant": "這是測試資料，不是真正的遊戲新聞。",
+    "category": "update", "game": "gta6", "tags": ["更新"], "importance": 5, "confidence": "official",
+    "publishedAt": "2026-12-04T03:00:00.000Z", "firstSeenAt": "2026-12-04T03:10:00.000Z", "relatedIds": [] },
+  { "id": "aaaaaaaaaaa2", "sourceId": "test", "sourceName": "測試論壇", "sourceUrl": "https://example.com/news/2", "lang_orig": "zh-Hant",
+    "title_orig": "測試新聞二", "headline_zhHant": "【測試】玩家整理的社群心得", "summary_zhHant": null,
+    "category": "news", "game": "gta6", "tags": [], "importance": 3, "confidence": "community",
+    "publishedAt": "2026-12-03T10:00:00.000Z", "firstSeenAt": "2026-12-03T10:05:00.000Z", "relatedIds": [] },
+  { "id": "aaaaaaaaaaa3", "sourceId": "test", "sourceName": "測試新聞網", "sourceUrl": "https://example.com/news/3", "lang_orig": "zh-Hant",
+    "title_orig": "測試新聞三", "headline_zhHant": "【測試】未證實的線上模式傳聞", "summary_zhHant": "【劇透】測試用的劇透內容，預設收起。",
+    "category": "rumour", "game": "gta6", "tags": [], "importance": 2, "confidence": "rumour",
+    "publishedAt": "2026-12-02T10:00:00.000Z", "firstSeenAt": "2026-12-02T10:05:00.000Z", "relatedIds": [] },
+  { "id": "aaaaaaaaaaa4", "sourceId": "test", "sourceName": "測試新聞網", "sourceUrl": "https://example.com/news/4", "lang_orig": "zh-Hant",
+    "title_orig": "No Chinese headline yet", "headline_zhHant": null, "summary_zhHant": null,
+    "category": "news", "game": "gta6", "tags": [], "importance": 1, "confidence": "community",
+    "publishedAt": "2026-12-04T05:00:00.000Z", "firstSeenAt": "2026-12-04T05:05:00.000Z", "relatedIds": [] }
+]

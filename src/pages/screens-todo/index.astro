@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import { load } from '../../lib/data';
+// Owner list (§5.2): pictures each guide still needs. We never take frames from other people's videos.
+const guides = load('guides').filter((g) => g.screensNeeded.length || (g.map && !g.map.pins.length));
+const total = guides.reduce((n, g) => n + g.screensNeeded.length, 0);
+---
+<Base title="截圖待辦" section="screens">
+  <h1 class="page">截圖待辦（站長用）</h1>
+  <p class="lede">攻略的每一步最好有一張自己的遊戲截圖（不能用別人影片的畫面）。目前還需要 {total} 張。</p>
+  <ol>
+    <li>在遊戲裡截圖（PS5：Create 鍵；Xbox：分享鍵），複製到電腦。</li>
+    <li>照下表的檔名存到 <code>incoming/screens/</code>（副檔名 jpg / png / webp 都可以）。</li>
+    <li>執行 <code>npm run screens</code>：網站會自動縮圖、去掉照片資訊，放到對應步驟。地圖截圖匯入後，用<a href="/tools/pins/">圖釘工具</a>標位置。</li>
+  </ol>
+  {guides.length ? guides.map((g) => (
+    <section>
+      <h2 class="sec"><a href={`/guides/${g.id}/`}>{g.title_zh}</a></h2>
+      {g.screensNeeded.length > 0 && (
+        <table class="todo">
+          <thead><tr><th scope="col">存成這個檔名</th><th scope="col">要拍什麼</th></tr></thead>
+          <tbody>{g.screensNeeded.map((s) => <tr><td><code>{g.id}--{s.key}.jpg</code></td><td>{s.what_zh}</td></tr>)}</tbody>
+        </table>
+      )}
+      {g.map && !g.map.pins.length && <p class="notice">地圖已有截圖但還沒放圖釘：<a href={`/tools/pins/?g=${g.id}`}>用圖釘工具標位置</a></p>}
+    </section>
+  )) : <p class="empty">目前沒有需要的截圖。</p>}
+  <p><a href="/names-todo/">另見：待確認的中文名稱</a></p>
+</Base>

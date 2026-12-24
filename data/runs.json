@@ -1,0 +1,28 @@
+[
+  {
+    "at": "2026-12-04T05:44:32.354Z",
+    "sources": {
+      "4gamers": {
+        "items": 50,
+        "gta": 4,
+        "fresh": 4
+      },
+      "gnn": {
+        "items": 30,
+        "gta": 0,
+        "fresh": 0
+      },
+      "bahamut-4737": {
+        "items": 30,
+        "gta": 10,
+        "fresh": 0
+      },
+      "3dm": {
+        "items": 22,
+        "gta": 20,
+        "fresh": 0
+      }
+    },
+    "added": 2
+  }
+]

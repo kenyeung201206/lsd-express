@@ -1,0 +1,2390 @@
+[
+  {
+    "id": "girardi-es9",
+    "name_en": "Girardi ES9",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$700。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 15 發。獨特改款（金色武器）：Duval Signature ES9、Quarter Mile ES9、Sand Storm ES9。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/es9-debbe36f",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 4.2,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 5.2,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 8.4,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 4.4,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/es9-debbe36f",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "手槍",
+    "class_en": "Military Pistol",
+    "price": "$700",
+    "where_zh": "Chuck's Tackle & Shot；未證實（單一來源）：Big Shots、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "klose-k17",
+    "name_en": "Klose K17",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$975。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 17 發。獨特改款（金色武器）：Caminos Signature K17、DWNPLY's K17、EJ's K17、Nite Raptor K17、PTT Youngin$ K17、San4San K17。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/k17-664c2127",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 4,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 4.2,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 8.5,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 3.8,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/k17-664c2127",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "手槍",
+    "class_en": "Service Pistol",
+    "price": "$975",
+    "where_zh": "Chuck's Tackle & Shot；未證實（單一來源）：Prestige Firearms、Big Shots、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "duke-1922",
+    "name_en": "Duke 1922",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,050。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 8 發。獨特改款（金色武器）：Brainwasher 1922、Brian's 1922、Deadringer 1922、Martha's 1922、Money Bag 1922、Monty's 1922、Raul's 1922、Russo's 1922。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/duke-1922-2856c189",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 5.5,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 4.8,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 8,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 4.6,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/duke-1922-2856c189",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "手槍",
+    "class_en": "Heavy Pistol",
+    "price": "$1,050",
+    "where_zh": "Chuck's Tackle & Shot；未證實（單一來源）：Prestige Firearms、Big Shots、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "girardi-es18",
+    "name_en": "Girardi ES18",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,550。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 30 發。獨特改款（金色武器）：The Guardian ES18。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/girardi-es18-718eae10",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 4.2,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 4.8,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/girardi-es18-718eae10",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "手槍",
+    "class_en": "Burst Pistol",
+    "price": "$1,550",
+    "where_zh": "未證實（單一來源）：Prestige Firearms、Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "klose-k17-mcd",
+    "name_en": "Klose K17 MCD",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,700。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 24 發。獨特改款（金色武器）：Dumpster K17 MCD、Stoner K17 MCD。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/klose-k17-mcd-c13f8a79",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 4,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 3.2,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 4.2,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/klose-k17-mcd-c13f8a79",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "手槍",
+    "class_en": "Automatic Pistol",
+    "price": "$1,700",
+    "where_zh": "未證實（單一來源）：Prestige Firearms、Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "scorpio-nipper-38",
+    "name_en": "Scorpio Nipper .38",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$550。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 8 發。獨特改款（金色武器）：Assassin Nipper .38、Low Point Nipper .38、Turnt Nipper .38、Zodiac Nipper .38、Mahi Nipper .38。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/nipper-38-4e261641",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 2.8,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 3,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 9,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 3,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/nipper-38-4e261641",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "手槍",
+    "class_en": "Compact Pistol",
+    "price": "$550",
+    "where_zh": "Chuck's Tackle & Shot；未證實（單一來源）：Big Shots、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "fairview-kalinga-50",
+    "name_en": "Fairview Kalinga .50",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$3,100。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 7 發。獨特改款（金色武器）：Convict Kalinga .50、Gil's Kalinga .50。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/fairview-kalinga-50-32dad65c",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 7,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 4,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 7.8,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/fairview-kalinga-50-32dad65c",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "手槍",
+    "class_en": ".50 Cal Pistol",
+    "price": "$3,100",
+    "where_zh": "未證實（單一來源）：Prestige Firearms、Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "coil-shocker",
+    "name_en": "Coil Shocker",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": null,
+    "notes_zh": null,
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/coil-shocker",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [],
+    "statsSource": null,
+    "class_zh": "手槍",
+    "class_en": "Stun gun",
+    "price": null,
+    "where_zh": null,
+    "requirement_zh": null
+  },
+  {
+    "id": "hawk-and-little-morgan",
+    "name_en": "Hawk & Little Morgan",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": null,
+    "notes_zh": "彈匣 6 發。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/morgan",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 5.7,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 5.4,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 7.8,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 6,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/morgan",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "左輪手槍",
+    "class_en": "Special revolver",
+    "price": null,
+    "where_zh": null,
+    "requirement_zh": null
+  },
+  {
+    "id": "scorpio-akulus",
+    "name_en": "Scorpio Akulus",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$3,000。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 6 發。獨特改款（金色武器）：Kingfishers Akulus、Swamp Bait Akulus。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/scorpio-akulus-b21ab05f",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 7,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 4.2,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 7.6,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 6,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/scorpio-akulus-b21ab05f",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "左輪手槍",
+    "class_en": "Heavy Revolver",
+    "price": "$3,000",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "duke-mustang-357",
+    "name_en": "Duke Mustang .357",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,800。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 6 發。獨特改款（金色武器）：Couch Potato Mustang .357、Honky Tonk Mustang .357。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/mustang-357-50e2d0a1",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 5.7,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 4.5,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 8,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 5.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/mustang-357-50e2d0a1",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "左輪手槍",
+    "class_en": "Magnum Revolver",
+    "price": "$1,800",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "wortham-wcr1",
+    "name_en": "Wortham WCR1",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$600。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 5 發。獨特改款（金色武器）：Iron & Oak WCR-1。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/wortham-wcr1-e965d25e",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 2.2,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 3.8,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 9,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 4.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/wortham-wcr1-e965d25e",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "左輪手槍",
+    "class_en": "Compact Revolver",
+    "price": "$600",
+    "where_zh": "未證實（單一來源）：Martez Empeños、Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "hawk-and-little-38",
+    "name_en": "Hawk & Little .38",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,075。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 6 發。獨特改款（金色武器）：Cargo H&L .38、Donnie's H&L .38、Jack Sheepe H&L .38、Lyle's H&L .38、Ride Free H&L .38。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/hawk-little-38-ba838185",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 2.5,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 5,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 8.6,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 4.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/hawk-little-38-ba838185",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "左輪手槍",
+    "class_en": "Double Action Revolver",
+    "price": "$1,075",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "schlamm-dw-9",
+    "name_en": "Schlamm DW-9",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,750。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 30 發。獨特改款（金色武器）：Furry DW-9。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/dw9-5e73b4f5",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 4.2,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 4.5,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 6.8,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 4,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/dw9-5e73b4f5",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "衝鋒槍",
+    "class_en": "Combat SMG",
+    "price": "$1,750",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "bzi-vatra",
+    "name_en": "BZI Vatra",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,200。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 20 發。獨特改款（金色武器）：Chronic Vatra、Double Cross Vatra、Kolt & Associates Vatra、Spangled Vatra。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/bzi-vatra-ec075dd8",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 4.2,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 3.8,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 6.5,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 4,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/bzi-vatra-ec075dd8",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "衝鋒槍",
+    "class_en": "Heavy SMG",
+    "price": "$1,200",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "vom-feuer-vf5c",
+    "name_en": "Vom Feuer VF5C",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$2,600。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 30 發。獨特改款（金色武器）：Scrapper VF5C。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/vom-feuer-vf5c-f11787be",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 4.2,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 4,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/vom-feuer-vf5c-f11787be",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "衝鋒槍",
+    "class_en": "Compact Military SMG",
+    "price": "$2,600",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "adb-pd-90",
+    "name_en": "ADB PD-90",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$3,350。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 30 發。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/adb-pd-90-f197f847",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 4.2,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 4.8,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 6.6,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 4.2,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/adb-pd-90-f197f847",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "衝鋒槍",
+    "class_en": "Assault SMG",
+    "price": "$3,350",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "zhang-wu-type-9",
+    "name_en": "Zhang Wu Type 9",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,100。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 10 發。獨特改款（金色武器）：Conspiracist Type 9、Marabunta Grande Type 9、Neon Sunset Type 9。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/zhang-wu-type-9-e7695a6a",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 4.2,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 3.8,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 7.8,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 3.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/zhang-wu-type-9-e7695a6a",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "衝鋒槍",
+    "class_en": "Machine Pistol",
+    "price": "$1,100",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "fortune-and-son-moreland-850",
+    "name_en": "Fortune & Son Moreland 850",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$700。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 5 發。獨特改款（金色武器）：CPD Moreland 850、Gutterball Moreland 850、Watcher Pro Moreland 850。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/850-b983299b",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 7.5,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 4.2,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 2.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/850-b983299b",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "霰彈槍",
+    "class_en": "Pump Action Shotgun",
+    "price": "$700",
+    "where_zh": "Chuck's Tackle & Shot；未證實（單一來源）：Big Shots、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "fortune-and-son-gorse-425",
+    "name_en": "Fortune & Son Gorse 425",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$850。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 5 發。獨特改款（金色武器）：Basher Gorse 425、San4San Gorse 425、Smuggler Gorse 425。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/fortune-son-gorse-425-48b56b7a",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 7.5,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 3.8,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 6.2,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 2,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/fortune-son-gorse-425-48b56b7a",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "霰彈槍",
+    "class_en": "Stubby Shotgun",
+    "price": "$850",
+    "where_zh": "Chuck's Tackle & Shot；未證實（單一來源）：Big Shots、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "shrewsbury-hobo",
+    "name_en": "Shrewsbury Hobo",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,325。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 2 發。獨特改款（金色武器）：Backdoor Hobo、Marabunta Grande Hobo。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/shrewsbury-hobo-681d04fb",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 8,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 3.6,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 6.4,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 2,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/shrewsbury-hobo-681d04fb",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "霰彈槍",
+    "class_en": "Double Barrel Sawed-Off",
+    "price": "$1,325",
+    "where_zh": "Chuck's Tackle & Shot；未證實（單一來源）：Big Shots、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "mason-and-keen-longshot",
+    "name_en": "Mason & Keen Longshot",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,425。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 2 發。獨特改款（金色武器）：Woodhatch Longshot。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/mason-keen-longshot-8b6c174e",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 8,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 4.1,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 5,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 2.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/mason-keen-longshot-8b6c174e",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "霰彈槍",
+    "class_en": "Sporting Shotgun",
+    "price": "$1,425",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "mason-and-keen-shortstraw",
+    "name_en": "Mason & Keen Shortstraw",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,625。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 2 發。獨特改款（金色武器）：Final Chapter Shortstraw。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/mason-keen-shortstraw-5e19f724",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 8,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 3.6,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 6.4,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 2,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/mason-keen-shortstraw-5e19f724",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "霰彈槍",
+    "class_en": "Sporting Sawed-Off",
+    "price": "$1,625",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "girardi-az1200",
+    "name_en": "Girardi AZ1200",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$2,300。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 5 發。獨特改款（金色武器）：Nitepower AZ1200。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/girardi-az1200-bddcd372",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 7.4,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 4.5,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 5.8,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 2.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/girardi-az1200-bddcd372",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "霰彈槍",
+    "class_en": "Semi-Auto Shotgun",
+    "price": "$2,300",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "girardi-verro",
+    "name_en": "Girardi Verro",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$2,700。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 5 發。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/girardi-verro-2c74b0c9",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 7.4,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 3.9,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 6.5,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 2,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/girardi-verro-2c74b0c9",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "霰彈槍",
+    "class_en": "Semi-Auto Stubby Shotgun",
+    "price": "$2,700",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "girardi-super400",
+    "name_en": "Girardi Super400",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$2,825。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 7 發。獨特改款（金色武器）：Bruiser Super400、Hostile Super400。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/girardi-super400-06d251a9",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 7.4,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 4.2,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 5.3,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 2.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/girardi-super400-06d251a9",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "霰彈槍",
+    "class_en": "Heavy Shotgun",
+    "price": "$2,825",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "kozlov-kvga-12",
+    "name_en": "Kozlov KVGA-12",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$3,650。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 8 發。獨特改款（金色武器）：Final Chapter KVGA-12。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/kozlov-kvga-12-90fede69",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 7.2,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 4.5,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 5.1,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 2.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/kozlov-kvga-12-90fede69",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "霰彈槍",
+    "class_en": "Auto Shotgun",
+    "price": "$3,650",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "goodwin-comshot-12",
+    "name_en": "Goodwin Comshot 12",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$3,825。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 7 發。獨特改款（金色武器）：Hellspawn Comshot 12、Unpacked Comshot 12。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/goodwin-comshot-12-82d7337b",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 7.7,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 4.2,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 4,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 2.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/goodwin-comshot-12-82d7337b",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "霰彈槍",
+    "class_en": "Combat Shotgun",
+    "price": "$3,825",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "duke-556",
+    "name_en": "Duke 556",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,450。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 30 發。獨特改款（金色武器）：Clunker 556、Cockroach Xtreme 556、Cold War 556、GRX 556、Kolt & Associates 556、Raul's CQB 556、Raul's Heist 556、Star Spangled 556。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/556-b1b6171f",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 5,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 6,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 5.8,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 6.2,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/556-b1b6171f",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "突擊步槍",
+    "class_en": "Carbine Rifle",
+    "price": "$1,450",
+    "where_zh": "Chuck's Tackle & Shot；未證實（單一來源）：Big Shots、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "hillinger-heathen",
+    "name_en": "Hillinger Heathen",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$2,450。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 30 發。獨特改款（金色武器）：Kingpin Heathen、Vice City Heathen。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/hillinger-heathen-08aa1eca",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 5,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 6.2,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 5.8,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 6.2,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/hillinger-heathen-08aa1eca",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "突擊步槍",
+    "class_en": "Bullpup Rifle",
+    "price": "$2,450",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "vom-feuer-vf-g1",
+    "name_en": "Vom Feuer VF-G1",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$3,700。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 30 發。獨特改款（金色武器）：La Polilla Negra VF-G1。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/vom-feuer-assault-rifle-5ebfda5c",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 5,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 6.2,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 5.8,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/vom-feuer-assault-rifle-5ebfda5c",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "突擊步槍",
+    "class_en": "Special Carbine",
+    "price": "$3,700",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "kozlov-kz-59",
+    "name_en": "Kozlov KZ-59",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,250。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 30 發。獨特改款（金色武器）：Drug Mule KZ-59、La Polilla Negra KZ-59、Marabunta Grande KZ-59、Pete's KZ-59、San4San KZ-59、Nightmare KZ-59。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/assault-rifle-54296645",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 5.4,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 5.2,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 5.2,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 6.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/assault-rifle-54296645",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "突擊步槍",
+    "class_en": "Assault Rifle",
+    "price": "$1,250",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "kozlov-hind",
+    "name_en": "Kozlov Hind",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,700。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 30 發。獨特改款（金色武器）：Little Cuba Hind。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/kozlov-hind-c467c97a",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 5.4,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 4.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/kozlov-hind-c467c97a",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "突擊步槍",
+    "class_en": "Compact Assault Rifle",
+    "price": "$1,700",
+    "where_zh": "未證實（單一來源）：Big Shots、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "adb-fra",
+    "name_en": "ADB FRA",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$2,900。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 20 發。獨特改款（金色武器）：Guardia Brothers FRA。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/adb-fra-51d6513c",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 5.8,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 5,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 5.3,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 6.9,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/adb-fra-51d6513c",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "突擊步槍",
+    "class_en": "Battle Rifle",
+    "price": "$2,900",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "hawk-and-little-mediator",
+    "name_en": "Hawk & Little Mediator",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$900。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 17 發。獨特改款（金色武器）：Mossy Mediator。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/hawk-little-mediator-dd9153a5",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 4.8,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 7.8,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 5.6,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 7,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/hawk-little-mediator-dd9153a5",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "戰術步槍",
+    "class_en": "Tactical Rifle",
+    "price": "$900",
+    "where_zh": "Chuck's Tackle & Shot；未證實（單一來源）：Martez Empeños、Big Shots、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "wortham-w-14",
+    "name_en": "Wortham W-14",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,400。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 20 發。獨特改款（金色武器）：Copperheads W-14、Shack Attack W-14。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/wortham-w-14-d2e43ddd",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 5.8,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 7.5,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 5.2,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 7.2,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/wortham-w-14-d2e43ddd",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "戰術步槍",
+    "class_en": "Combat Rifle",
+    "price": "$1,400",
+    "where_zh": "Chuck's Tackle & Shot；未證實（單一來源）：Big Shots、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "hillinger-m306-tmr",
+    "name_en": "Hillinger M306 TMR",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$2,550。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 20 發。獨特改款（金色武器）：Black Eagle Import M306 TMR。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/hillinger-m306-tmr-3e472363",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 6.2,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 7.8,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 5.5,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 7.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/hillinger-m306-tmr-3e472363",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "戰術步槍",
+    "class_en": "Marksman Elite Rifle",
+    "price": "$2,550",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "shrewsbury-sm-69",
+    "name_en": "Shrewsbury SM-69",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$1,850。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 5 發。獨特改款（金色武器）：Cruel Huntsman's SM-69、FIB SM-69、Firebreak SM-69、Killtelligence SM-69。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/shrewsbury-sm-69-fb152eb2",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 6.8,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/shrewsbury-sm-69-fb152eb2",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "狙擊步槍",
+    "class_en": "Hunting Sniper Rifle",
+    "price": "$1,850",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "shrewsbury-sms-01",
+    "name_en": "Shrewsbury SMS-01",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$2,150。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "獨特改款（金色武器）：Gun Nut SMS-01、IAA SMS-01。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/shrewsbury-sms-01-90e24223",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 6.8,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 8.6,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 3.3,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 8.4,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/shrewsbury-sms-01-90e24223",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "狙擊步槍",
+    "class_en": "Advanced Sniper Rifle",
+    "price": "$2,150",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "fairview-ff-sr",
+    "name_en": "Fairview FF-SR",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$2,950。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 10 發。獨特改款（金色武器）：Internal Affairs FF-SR。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/fairview-ff-sr-f9298f4c",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 8,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/fairview-ff-sr-f9298f4c",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "狙擊步槍",
+    "class_en": "Combat Sniper Rifle",
+    "price": "$2,950",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "fairview-ff-50",
+    "name_en": "Fairview FF-50",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$3,975。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 5 發。獨特改款（金色武器）：Island Poacher FF-50。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/fairview-ff-50-82afeb39",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 8.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/fairview-ff-50-82afeb39",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "狙擊步槍",
+    "class_en": "Heavy Sniper Rifle",
+    "price": "$3,975",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "adb-m350",
+    "name_en": "ADB M350",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$10,000。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 100 發。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/adb-m350-fe1f6abc",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 6.5,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 3,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 3.2,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 6.2,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/adb-m350-fe1f6abc",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "機槍",
+    "class_en": "Combat Machine Gun",
+    "price": "$10,000",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "goodwin-lmg-6",
+    "name_en": "Goodwin LMG 6",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": null,
+    "notes_zh": "彈匣 100 發。獨特改款（金色武器）：Francisco's LMG 6、Mercenary LMG 6。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/goodwin-lmg-6-eacff417",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 6.8,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 2.8,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 2.8,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 6.5,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/goodwin-lmg-6-eacff417",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "機槍",
+    "class_en": null,
+    "price": null,
+    "where_zh": null,
+    "requirement_zh": null
+  },
+  {
+    "id": "hillinger-boomer",
+    "name_en": "Hillinger Boomer",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$12,000。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": "彈匣 1 發。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/hillinger-boomer-1588827f",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 9.2,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 6,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 4,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/hillinger-boomer-1588827f",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "發射器",
+    "class_en": "Compact Grenade Launcher",
+    "price": "$12,000",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "deever-tech-glr40",
+    "name_en": "Deever Tech GLR40",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": null,
+    "notes_zh": "彈匣 6 發。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/grenade-launcher-a511d558",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 9.2,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 4,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/grenade-launcher-a511d558",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "發射器",
+    "class_en": null,
+    "price": null,
+    "where_zh": null,
+    "requirement_zh": null
+  },
+  {
+    "id": "hauners-h-at",
+    "name_en": "Hauners H-AT",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": null,
+    "notes_zh": "彈匣 1 發。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/hauners-h-at-1243dfca",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [
+      {
+        "label_zh": "傷害",
+        "value": 9.6,
+        "max": 10
+      },
+      {
+        "label_zh": "精準度",
+        "value": 4.5,
+        "max": 10
+      },
+      {
+        "label_zh": "操控性",
+        "value": 3,
+        "max": 10
+      },
+      {
+        "label_zh": "射程",
+        "value": 8,
+        "max": 10
+      }
+    ],
+    "statsSource": {
+      "name": "OP.GG GTA 6 資料庫",
+      "url": "https://op.gg/zh-tw/gta6/weapons/hauners-h-at-1243dfca",
+      "note": "遊戲武器選單評分（滿分 10），非實測"
+    },
+    "class_zh": "發射器",
+    "class_en": "Rocket Launcher",
+    "price": null,
+    "where_zh": null,
+    "requirement_zh": null
+  },
+  {
+    "id": "brass-knuckles",
+    "name_en": "Brass Knuckles",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": null,
+    "notes_zh": "價格 $95（單一來源，未證實）。",
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/knuckle-dusters-0e98e4fb",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [],
+    "statsSource": null,
+    "class_zh": "近戰武器",
+    "class_en": null,
+    "price": null,
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak",
+    "requirement_zh": null
+  },
+  {
+    "id": "hunting-knife",
+    "name_en": "Hunting Knife",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$125。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": null,
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/hunting-knife-5a00eb2d",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [],
+    "statsSource": null,
+    "class_zh": "近戰武器",
+    "class_en": null,
+    "price": "$125",
+    "where_zh": "Chuck's Tackle & Shot；未證實（單一來源）：Big Shots、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "bushcraft-knife",
+    "name_en": "Bushcraft Knife",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$230。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": null,
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/bushcraft-knife-c3ef50ed",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [],
+    "statsSource": null,
+    "class_zh": "近戰武器",
+    "class_en": null,
+    "price": "$230",
+    "where_zh": "Chuck's Tackle & Shot；未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "edc-knife",
+    "name_en": "EDC Knife",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$275。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": null,
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/edc-knife-37935d20",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [],
+    "statsSource": null,
+    "class_zh": "近戰武器",
+    "class_en": null,
+    "price": "$275",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "diving-knife",
+    "name_en": "Diving Knife",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$300。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": null,
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/diving-knife-22211f81",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [],
+    "statsSource": null,
+    "class_zh": "近戰武器",
+    "class_en": null,
+    "price": "$300",
+    "where_zh": "Chuck's Tackle & Shot；未證實（單一來源）：Big Shots、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "switchblade",
+    "name_en": "Switchblade",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$290。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": null,
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/switchblade-eb2cd70d",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [],
+    "statsSource": null,
+    "class_zh": "近戰武器",
+    "class_en": null,
+    "price": "$290",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "combat-knife",
+    "name_en": "Combat Knife",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$285。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": null,
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/combat-knife-c14fd59e",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [],
+    "statsSource": null,
+    "class_zh": "近戰武器",
+    "class_en": null,
+    "price": "$285",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "survival-knife",
+    "name_en": "Survival Knife",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$315。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": null,
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/survival-knife-d412f85a",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [],
+    "statsSource": null,
+    "class_zh": "近戰武器",
+    "class_en": null,
+    "price": "$315",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "baton",
+    "name_en": "Baton",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$160。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": null,
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/baton-78d63d7b",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [],
+    "statsSource": null,
+    "class_zh": "近戰武器",
+    "class_en": null,
+    "price": "$160",
+    "where_zh": "未證實（單一來源）：Big Shots、Iron & Oak、Phil's Ammu-Nation",
+    "requirement_zh": null
+  },
+  {
+    "id": "frag-grenade",
+    "name_en": "Frag Grenade",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$140。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": null,
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/frag-grenade-a6c1ea66",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [],
+    "statsSource": null,
+    "class_zh": "爆裂物",
+    "class_en": null,
+    "price": "$140",
+    "where_zh": "未證實（單一來源）：Chuck's Tackle & Shot、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  },
+  {
+    "id": "sticky-bomb",
+    "name_en": "Sticky Bomb",
+    "name_zh": null,
+    "game": "gta6",
+    "howToGet_zh": "在槍店購買，$185。各家 Ammu-Nation 的庫存不同。",
+    "notes_zh": null,
+    "sources": [
+      {
+        "name": "OP.GG GTA 6 資料庫",
+        "url": "https://op.gg/zh-tw/gta6/weapons/sticky-bomb-af7800b6",
+        "note": "類別、價格、選單評分、販售商店"
+      }
+    ],
+    "lastVerified": "2026-12-04",
+    "confidence": "community",
+    "stats": [],
+    "statsSource": null,
+    "class_zh": "爆裂物",
+    "class_en": null,
+    "price": "$185",
+    "where_zh": "未證實（單一來源）：Chuck's Tackle & Shot、Phil's Ammu-Nation、Pawn & Gun",
+    "requirement_zh": null
+  }
+]

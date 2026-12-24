@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import StoryCard from '../../components/StoryCard.astro';
+import { visibleStories } from '../../lib/data';
+const stories = visibleStories().filter((s) => s.category === 'update');
+---
+<Base title="更新與修正" section="updates">
+  <h1 class="page">更新與修正</h1>
+  <p class="notice">GTA VI 目前只有單人模式，Rockstar 沒有公布固定的更新時間表，也沒有每週活動。線上模式推出後，這一區會加上每週獎勵、折扣與限時內容。</p>
+  {stories.length ? <div class="grid">{stories.map((s) => <StoryCard story={s} />)}</div>
+    : <p class="empty">還沒有更新與修正的消息。</p>}
+</Base>

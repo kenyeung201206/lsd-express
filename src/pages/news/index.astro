@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import StoryCard from '../../components/StoryCard.astro';
+import { visibleStories } from '../../lib/data';
+const stories = visibleStories().filter((s) => s.category !== 'update');
+---
+<Base title="新聞" section="news">
+  <h1 class="page">新聞</h1>
+  <p class="lede">官方消息、社群情報與傳聞（傳聞會標示「傳聞 / 未證實」）。</p>
+  {stories.length ? <div class="grid">{stories.map((s) => <StoryCard story={s} />)}</div>
+    : <p class="empty">還沒有新聞。</p>}
+</Base>

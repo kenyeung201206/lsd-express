@@ -1,0 +1,4 @@
+[{ "id": "test-car", "name_en": "Test Car", "name_zh": { "value": "測試跑車", "source": { "name": "測試來源", "url": "https://example.com/test" } },
+   "game": "gta6", "howToGet_zh": "測試資料：任務獎勵。", "notes_zh": null, "guideId": null, "images": [],
+   "sources": [{ "name": "測試來源", "url": "https://example.com/test" }], "lastVerified": "2026-12-04", "confidence": "community",
+   "class_zh": "超級跑車", "manufacturer": "Testco", "price": null, "where_zh": null, "topSpeed": null }]
