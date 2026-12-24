@@ -24,5 +24,31 @@
       }
     },
     "added": 2
+  },
+  {
+    "at": "2026-12-24T15:33:25.976Z",
+    "sources": {
+      "4gamers": {
+        "items": 50,
+        "gta": 1,
+        "fresh": 1
+      },
+      "gnn": {
+        "items": 30,
+        "gta": 0,
+        "fresh": 0
+      },
+      "bahamut-4737": {
+        "items": 30,
+        "gta": 11,
+        "fresh": 7
+      },
+      "3dm": {
+        "items": 21,
+        "gta": 0,
+        "fresh": 0
+      }
+    },
+    "added": 6
   }
 ]
