@@ -1,12 +1,34 @@
 [
   {
+    "id": "c85254aa5e8f",
+    "sourceName": "巴哈姆特 俠盜獵車手系列 哈啦板",
+    "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118755",
+    "lang_orig": "zh-Hant",
+    "title_orig": "我做了 GTA6 繁中攻略地圖 App，徵 12 位 Android 玩家幫忙封閉測試",
+    "headline_zhHant": "我做了 GTA6 繁中攻略地圖 App，徵 12 位 Android 玩家幫忙封閉測試",
+    "brief": "還在對著英文地圖找收集品嗎？我自己玩的時候被這個搞到很煩，乾脆自己做了一個全繁中的攻略地圖 App，雷歐奈達裡要找的東西幾乎都塞進去了。先放幾張圖給大家看看長怎樣。",
+    "category": "guide",
+    "confidence": "community"
+  },
+  {
+    "id": "ad08d2aa4ebc",
+    "sourceName": "巴哈姆特 俠盜獵車手系列 哈啦板",
+    "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118810",
+    "lang_orig": "zh-Hant",
+    "title_orig": "【心得】作弊項目挑戰：六星存活六分鐘，難度算簡單",
+    "headline_zhHant": "【心得】作弊項目挑戰：六星存活六分鐘，難度算簡單",
+    "brief": "其實蠻簡單的，我只用傑森一人，我怕小露在那邊拖時間。 藥品當然5 3滿瓶最好，我是帶一把機關槍和火箭筒，原本是打算拿來炸直升機的，沒想到坦克直接轟下來，幸運，機關槍",
+    "category": "news",
+    "confidence": "community"
+  },
+  {
     "id": "ad01c5aa4eb6",
     "sourceName": "巴哈姆特 俠盜獵車手系列 哈啦板",
     "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118831",
     "lang_orig": "zh-Hant",
     "title_orig": "【閒聊】GTA6的各種離奇片段。",
     "headline_zhHant": "【閒聊】GTA6的各種離奇片段。",
-    "brief": "影片來自YouTube 覺得太有趣，放上分享。",
+    "brief": "",
     "category": "news",
     "confidence": "community"
   },
@@ -17,7 +39,7 @@
     "lang_orig": "zh-Hant",
     "title_orig": "【密技】【情報】GTA6 密技共61種！需通關才能使用（非實測）",
     "headline_zhHant": "【密技】【情報】GTA6 密技共61種！需通關才能使用（非實測）",
-    "brief": "",
+    "brief": "【情報】GTA6 密技共61種！需通關才能使用（非實測） GTA 6 已於 2026/11/19 上市，看到有人詢問這代是否還有密技，整理一下國外攻略目前公布的資訊。 先說明：以下資料來自 PowerPyx、",
     "category": "news",
     "confidence": "community"
   },
@@ -94,7 +116,7 @@
     "lang_orig": "zh-Hant",
     "title_orig": "【心得】為了這台車的原廠塗裝，我玩了六個小時",
     "headline_zhHant": "【心得】為了這台車的原廠塗裝，我玩了六個小時",
-    "brief": "",
+    "brief": "昨天晚上根本不是在推進第二章的劇情，而是花了整個晚上在處理一輛車啊！😂 原本只需要花185元恢復原廠塗裝，結果因為疑似遇到Bug，整個過程變成： 兩家包膜店都無法恢復原廠",
     "category": "news",
     "confidence": "community"
   }
