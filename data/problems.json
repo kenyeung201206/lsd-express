@@ -2,8 +2,8 @@
   {
     "id": "fetch:bahamut-4737:HTTP 403 from https://forum.gamer.com.tw/B.php?bsn=4737",
     "firstSeen": "2026-12-24T21:19:12.732Z",
-    "lastSeen": "2026-12-24T21:19:12.732Z",
-    "count": 1,
+    "lastSeen": "2026-12-25T10:44:20.410Z",
+    "count": 2,
     "step": "fetch:bahamut-4737",
     "error": "HTTP 403 from https://forum.gamer.com.tw/B.php?bsn=4737",
     "status": "open"

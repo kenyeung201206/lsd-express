@@ -103,5 +103,32 @@
       }
     },
     "added": 1
+  },
+  {
+    "at": "2026-12-25T10:44:20.410Z",
+    "sources": {
+      "4gamers": {
+        "items": 50,
+        "gta": 1,
+        "fresh": 1
+      },
+      "gnn": {
+        "items": 30,
+        "gta": 0,
+        "fresh": 0
+      },
+      "bahamut-4737": {
+        "items": 0,
+        "gta": 0,
+        "fresh": 0,
+        "error": "HTTP 403 from https://forum.gamer.com.tw/B.php?bsn=4737"
+      },
+      "3dm": {
+        "items": 21,
+        "gta": 0,
+        "fresh": 0
+      }
+    },
+    "added": 0
   }
 ]
