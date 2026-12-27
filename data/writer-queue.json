@@ -1,5 +1,16 @@
 [
   {
+    "id": "ad164aaa4ec7",
+    "sourceName": "巴哈姆特 俠盜獵車手系列 哈啦板",
+    "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118850",
+    "lang_orig": "zh-Hant",
+    "title_orig": "【攻略】保存任務外觀實測",
+    "headline_zhHant": "【攻略】保存任務外觀實測",
+    "brief": "關於保存任務服裝BUG，很多人都知道比利的商場鼠竄任務，可以一開始就騎車到服裝店保存套裝。好奇其他任務服裝能不能保存，參考一些國外討論串，做了很多嘗試，發現蠻有趣的",
+    "category": "guide",
+    "confidence": "community"
+  },
+  {
     "id": "ad12c8aa4ec4",
     "sourceName": "巴哈姆特 俠盜獵車手系列 哈啦板",
     "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118844",
@@ -39,7 +50,7 @@
     "lang_orig": "zh-Hant",
     "title_orig": "我做了 GTA6 繁中攻略地圖 App，徵 12 位 Android 玩家幫忙封閉測試",
     "headline_zhHant": "我做了 GTA6 繁中攻略地圖 App，徵 12 位 Android 玩家幫忙封閉測試",
-    "brief": "GTA VI 全繁中攻略地圖，2,256 個收集點位，找東西、記進度、查車查槍查衣服，一支 App 全包，無廣告。 先講招募：Google Play 上架前規定要 12 位 Android 測試者連續測試 14 天，目前已登",
+    "brief": "【12/27 功能更新】測試者已集滿 12 人，最新版已發給測試者。主文更新為全功能介紹：22 項功能逐項配圖，資料展示一次看完。候補名額開放中，有人退出依序遞補。 GTA VI 全繁中攻",
     "category": "guide",
     "confidence": "community"
   },
@@ -105,7 +116,7 @@
     "lang_orig": "zh-Hant",
     "title_orig": "【心得】GTA 6【《準確、操控、射程》】 三大核心及槍枝類別推薦  !!",
     "headline_zhHant": "【心得】GTA 6【《準確、操控、射程》】 三大核心及槍枝類別推薦  !!",
-    "brief": "GTA6 槍械分為三大能力數值機制 準確性（Accuracy）： 控制子彈散佈（Bullet Spread）與連續射擊時準心擴散的速度。 數值越高，開鏡瞄準（ADS）與對付移動目標時的彈道越集中 對於霰彈",
+    "brief": "",
     "category": "news",
     "confidence": "community"
   },
