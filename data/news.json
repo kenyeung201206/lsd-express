@@ -1,5 +1,24 @@
 [
   {
+    "id": "42f77abf9750",
+    "sourceId": "4gamers",
+    "sourceName": "4Gamers",
+    "sourceUrl": "https://www.4gamers.com.tw/news/detail/84228/acep-call-on-rockstar-to-remove-hospital-violence-from-gta-6",
+    "lang_orig": "zh-Hant",
+    "title_orig": "美國急診醫師學會公開信致Rockstar 要求刪除《GTA6》醫院暴力內容",
+    "headline_zhHant": "美國急診醫師學會公開信致Rockstar 要求刪除《GTA6》醫院暴力內容",
+    "summary_zhHant": null,
+    "category": "news",
+    "game": "gta6",
+    "tags": [],
+    "importance": 3,
+    "confidence": "community",
+    "publishedAt": "2026-12-27T19:12:08.000Z",
+    "firstSeenAt": "2026-12-27T21:28:51.882Z",
+    "relatedIds": [],
+    "skipped": false
+  },
+  {
     "id": "ad164aaa4ec7",
     "sourceId": "bahamut-4737",
     "sourceName": "巴哈姆特 俠盜獵車手系列 哈啦板",
