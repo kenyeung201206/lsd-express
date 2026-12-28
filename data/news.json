@@ -1,5 +1,24 @@
 [
   {
+    "id": "4ef0f30f0058",
+    "sourceId": "4gamers",
+    "sourceName": "4Gamers",
+    "sourceUrl": "https://www.4gamers.com.tw/news/detail/84230/gta-6-played-on-pregnancy-test",
+    "lang_orig": "zh-Hant",
+    "title_orig": "驗孕棒也能玩《GTA6》？改造後跑出12FPS 但垃圾桶和路人完全分不出來😂",
+    "headline_zhHant": "驗孕棒也能玩《GTA6》？改造後跑出12FPS 但垃圾桶和路人完全分不出來😂",
+    "summary_zhHant": null,
+    "category": "news",
+    "game": "gta6",
+    "tags": [],
+    "importance": 3,
+    "confidence": "community",
+    "publishedAt": "2026-12-28T02:15:15.000Z",
+    "firstSeenAt": "2026-12-28T02:54:30.114Z",
+    "relatedIds": [],
+    "skipped": false
+  },
+  {
     "id": "42f77abf9750",
     "sourceId": "4gamers",
     "sourceName": "4Gamers",
