@@ -1,5 +1,49 @@
 [
   {
+    "id": "ad0c54aa4ebf",
+    "sourceName": "巴哈姆特 俠盜獵車手系列 哈啦板",
+    "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118864",
+    "lang_orig": "zh-Hant",
+    "title_orig": "【攻略】整理一下GTA VI會錯過的收集品",
+    "headline_zhHant": "【攻略】整理一下GTA VI會錯過的收集品",
+    "brief": "會被錯過的任務（有收集品）（整理中） 會被錯過的隨機事件（有收集品）（整理中） 不會重生的與眾不同載具 紅字為會被錯過連圖鑑都補不了的與眾不同載具 藍字不肯定當下沒",
+    "category": "guide",
+    "confidence": "community"
+  },
+  {
+    "id": "c82945aa5e6c",
+    "sourceName": "巴哈姆特 俠盜獵車手系列 哈啦板",
+    "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118792",
+    "lang_orig": "zh-Hant",
+    "title_orig": "【攻略】GTA6 健身挑戰-特確斯塔游泳 路線圖",
+    "headline_zhHant": "【攻略】GTA6 健身挑戰-特確斯塔游泳 路線圖",
+    "brief": "描述: 在 15 分鐘內從特確斯塔靜居地游泳至海星島。 訣竅: 途中不可上岸。游泳前可以先給手指暖身一下XD",
+    "category": "guide",
+    "confidence": "community"
+  },
+  {
+    "id": "cfab7caa6259",
+    "sourceName": "巴哈姆特 俠盜獵車手系列 哈啦板",
+    "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118404",
+    "lang_orig": "zh-Hant",
+    "title_orig": "【心得】六代靶場全金牌跟無人機100%心得（修訂版）",
+    "headline_zhHant": "【心得】六代靶場全金牌跟無人機100%心得（修訂版）",
+    "brief": "目前已經白金了，增修一些細節 這兩個項目應該是這代白金最具操作門檻的，手殘黨可能會在上面花數十小時 先說靶場 有兩座靶場 羅傑斯（共24面金牌）跟葛里芬（共18面金牌） 難",
+    "category": "news",
+    "confidence": "community"
+  },
+  {
+    "id": "26be39b4789a",
+    "sourceName": "4Gamers",
+    "sourceUrl": "https://www.4gamers.com.tw/news/detail/84281/gta-6-postgame-gta-4-purgatory-niko-bellic-return-rockstar-rob-nelson",
+    "lang_orig": "zh-Hant",
+    "title_orig": "《GTA6》通關後回到最終任務前 Rockstar：不想讓傑森跟露西亞陷《GTA4》的空虛無奈",
+    "headline_zhHant": "《GTA6》通關後回到最終任務前 Rockstar：不想讓傑森跟露西亞陷《GTA4》的空虛無奈",
+    "brief": "Rockstar North 共同工作室負責人、《俠盜獵車手 VI》（簡稱 GTA 6）開發主管 Rob Nelson 近日接受外媒 VGC 專訪談到遊戲通關後的世界結構，以及《GTA 4》對新作的影響。",
+    "category": "news",
+    "confidence": "community"
+  },
+  {
     "id": "bf42a8aa5950",
     "sourceName": "巴哈姆特 俠盜獵車手系列 哈啦板",
     "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118658",
@@ -28,7 +72,7 @@
     "lang_orig": "zh-Hant",
     "title_orig": "【閒聊】自從玩了GTA6，休閒娛樂剩下玩GTA6跟看AI短劇。",
     "headline_zhHant": "【閒聊】自從玩了GTA6，休閒娛樂剩下玩GTA6跟看AI短劇。",
-    "brief": "胃口都被養大。不是GTA6就是AI短劇。 對其他遊戲都沒興趣。= = 有人的休閒娛樂也是這樣生活的嗎? 話說AI短劇越做越有趣。 每部都上千集。看都看不完。",
+    "brief": "",
     "category": "news",
     "confidence": "community"
   },
@@ -94,7 +138,7 @@
     "lang_orig": "zh-Hant",
     "title_orig": "驗孕棒也能玩《GTA6》？改造後跑出12FPS 但垃圾桶和路人完全分不出來😂",
     "headline_zhHant": "驗孕棒也能玩《GTA6》？改造後跑出12FPS 但垃圾桶和路人完全分不出來😂",
-    "brief": "《GTA6》目前只在 PS5 與 Xbox Series X|S 推出，YouTuber MORPH 卻找到了另一種遊玩裝置：驗孕棒。他將一隻電子驗孕棒改造裝上迷你螢幕，實際拿來玩《GTA6》。",
+    "brief": "",
     "category": "news",
     "confidence": "community"
   },
@@ -105,7 +149,7 @@
     "lang_orig": "zh-Hant",
     "title_orig": "美國急診醫師學會公開信致Rockstar 要求刪除《GTA6》醫院暴力內容",
     "headline_zhHant": "美國急診醫師學會公開信致Rockstar 要求刪除《GTA6》醫院暴力內容",
-    "brief": "美國急診醫師學會（American College of Emergency Physicians，簡稱 ACEP）發出一封公開信，要求 Rockstar 刪除《GTA6》中醫院暴力的內容。在遊戲的第一章有一場在醫院中的槍戰，這也是導致 ACEP 跳出來的主因。",
+    "brief": "",
     "category": "news",
     "confidence": "community"
   },
