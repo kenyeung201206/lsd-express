@@ -1,5 +1,27 @@
 [
   {
+    "id": "ad0c50aa4ebf",
+    "sourceName": "巴哈姆特 俠盜獵車手系列 哈啦板",
+    "sourceUrl": "https://forum.gamer.com.tw/C.php?bsn=4737&snA=118868",
+    "lang_orig": "zh-Hant",
+    "title_orig": "【心得】有關獨特武器與自訂武器的差別",
+    "headline_zhHant": "【心得】有關獨特武器與自訂武器的差別",
+    "brief": "最近看到有留言對於小數點後幾位而感到煩惱要拿異款還是拿自訂。 我個人覺得是「完全無所謂」哦。 數值固然是一種比較項目，但熟悉「一把槍」又是另一種狀況了，就以最容易",
+    "category": "news",
+    "confidence": "community"
+  },
+  {
+    "id": "681ab05235b7",
+    "sourceName": "巴哈姆特 GNN",
+    "sourceUrl": "https://gnn.gamer.com.tw/detail.php?sn=317727",
+    "lang_orig": "zh-Hant",
+    "title_orig": "美國演員指控《俠盜獵車手 6》未經授權使用其肖像 訴訟文件曝光",
+    "headline_zhHant": "美國演員指控《俠盜獵車手 6》未經授權使用其肖像 訴訟文件曝光",
+    "brief": "根據 IGN 與《紐約郵報》等外媒報導，曾參與《俠盜獵車手 6（Grand Theft Auto VI）》演出的百老匯演員 George Anthony Richardson 日前對 Rockstar Games、母公司 Take-Two Interactive 及 Take 2 Productions 提起訴....",
+    "category": "news",
+    "confidence": "community"
+  },
+  {
     "id": "8ba49e872ded",
     "sourceName": "4Gamers",
     "sourceUrl": "https://www.4gamers.com.tw/news/detail/84289/gta-6-actor-michael-jai-white-calls-video-games-wasted-time",
@@ -39,7 +61,7 @@
     "lang_orig": "zh-Hant",
     "title_orig": "【攻略】整理一下GTA VI會錯過的收集品",
     "headline_zhHant": "【攻略】整理一下GTA VI會錯過的收集品",
-    "brief": "會被錯過的任務（無收集品）（整理中） 會被錯過的任務（有收集品）（整理中） 會被錯過的隨機事件（有收集品）（整理中） 不會重生的與眾不同載具 紅字為會被錯過連圖鑑都",
+    "brief": "會被錯過的任務（不影響收集）主要是多一些小劇情，可能加好感，錯過也不太可惜 第一章〈買雜貨〉（〈歸家〉前） 第一章〈買花〉（〈歸家〉前） 第一章〈理髮〉（〈歸家〉前",
     "category": "guide",
     "confidence": "community"
   },
@@ -314,7 +336,7 @@
     "lang_orig": "zh-Hant",
     "title_orig": "【心得】【分享】GTA6 搶劫、據點 、逃避警星機制、車輛選擇及改裝心得!!",
     "headline_zhHant": "【心得】【分享】GTA6 搶劫、據點 、逃避警星機制、車輛選擇及改裝心得!!",
-    "brief": "前言：目前邁入個人GTA6 達三百小時 目前已定居第四章末章，劇情不在推進 個人全程享受遊戲過程不用遊戲BUG 車子慢慢收集，享受打劫(銀行、珠寶) 輪番轟爆 (毒品幫派據點)  GTA6 這",
+    "brief": "",
     "category": "news",
     "confidence": "community"
   },
